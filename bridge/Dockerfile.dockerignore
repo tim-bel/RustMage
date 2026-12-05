@@ -1,0 +1,24 @@
+# BuildKit Dockerfile-specific ignore file for bridge/Dockerfile.
+# Overrides root .dockerignore so the bridge image gets only the Java XMage
+# files required to compile Mage, Mage.Common, and bridge/ without copying
+# Rust crates, Node modules, card data, or unused Mage.* modules.
+*
+
+!pom.xml
+!repository
+!repository/**
+!Mage
+!Mage/**
+!Mage.Common
+!Mage.Common/**
+!bridge
+!bridge/**
+
+# Exclude Maven build output directories
+# (Keep Java source package Mage/src/main/java/mage/target/)
+Mage/target
+Mage/target/**
+Mage.Common/target
+Mage.Common/target/**
+bridge/target
+bridge/target/**

@@ -1,0 +1,193 @@
+{
+  "total_java_files_scanned": 32866,
+  "total_cards_migrated": 32866,
+  "basic_lands_migrated": 5,
+  "total_sets_indexed": 600,
+  "total_printings_indexed": 95125,
+  "parse_failures": 0,
+  "tier1_count": 3856,
+  "tier2_count": 20376,
+  "tier3_count": 8634,
+  "tier1_pct": 11.73,
+  "tier2_pct": 62.0,
+  "tier3_pct": 26.27,
+  "layout_counts": {
+    "adventure": 137,
+    "leveler": 25,
+    "meld": 7,
+    "modaldfc": 99,
+    "normal": 32004,
+    "omen": 13,
+    "prepare": 67,
+    "room": 28,
+    "split": 95,
+    "transform": 390,
+    "vengeance": 1
+  },
+  "top_keywords": [
+    [
+      "Flying",
+      3756
+    ],
+    [
+      "Trample",
+      1502
+    ],
+    [
+      "Enchant",
+      1247
+    ],
+    [
+      "Haste",
+      1111
+    ],
+    [
+      "Vigilance",
+      1026
+    ],
+    [
+      "First Strike",
+      742
+    ],
+    [
+      "Flash",
+      640
+    ],
+    [
+      "Equip",
+      618
+    ],
+    [
+      "Lifelink",
+      599
+    ],
+    [
+      "Enters tapped",
+      570
+    ],
+    [
+      "Menace",
+      559
+    ],
+    [
+      "Deathtouch",
+      522
+    ],
+    [
+      "Reach",
+      513
+    ],
+    [
+      "Indestructible",
+      437
+    ],
+    [
+      "Defender",
+      328
+    ],
+    [
+      "Cycling",
+      303
+    ],
+    [
+      "Hexproof",
+      285
+    ],
+    [
+      "Double Strike",
+      275
+    ],
+    [
+      "Protection",
+      259
+    ],
+    [
+      "Ward",
+      238
+    ]
+  ],
+  "top_effects": [
+    [
+      "boost",
+      4714
+    ],
+    [
+      "create_token",
+      2729
+    ],
+    [
+      "draw_cards",
+      2727
+    ],
+    [
+      "add_mana",
+      2648
+    ],
+    [
+      "add_counters",
+      2200
+    ],
+    [
+      "damage",
+      1650
+    ],
+    [
+      "attach",
+      1607
+    ],
+    [
+      "gain_life",
+      1196
+    ],
+    [
+      "destroy",
+      1192
+    ],
+    [
+      "lose_life",
+      720
+    ],
+    [
+      "return_from_graveyard",
+      719
+    ],
+    [
+      "search_library",
+      625
+    ],
+    [
+      "tap",
+      476
+    ],
+    [
+      "return_to_hand",
+      420
+    ],
+    [
+      "scry",
+      404
+    ],
+    [
+      "exile",
+      389
+    ],
+    [
+      "mill",
+      374
+    ],
+    [
+      "untap",
+      332
+    ],
+    [
+      "counter_spell",
+      318
+    ],
+    [
+      "discard_cards",
+      289
+    ]
+  ],
+  "duration_ms": 1420,
+  "sample_failures": []
+}

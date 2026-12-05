@@ -1,0 +1,28 @@
+[package]
+name = "mage-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mage-core.workspace = true
+mage-dsl.workspace = true
+mage-protocol.workspace = true
+mage-ai.workspace = true
+tokio.workspace = true
+axum.workspace = true
+futures-util.workspace = true
+tower-http.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+thiserror.workspace = true
+rand.workspace = true
+
+[dev-dependencies]
+tower.workspace = true
+http-body-util.workspace = true
+tokio-tungstenite = "0.26"

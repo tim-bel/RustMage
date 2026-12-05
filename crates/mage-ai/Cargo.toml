@@ -1,0 +1,11 @@
+[package]
+name = "mage-ai"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mage-core.workspace = true
+serde.workspace = true
+rand.workspace = true
+rand_chacha.workspace = true

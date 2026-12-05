@@ -1,0 +1,4202 @@
+[
+  {
+    "code": "PGRU",
+    "name": "Guru",
+    "release_date": "1990-01-02",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "LEA",
+    "name": "Limited Edition Alpha",
+    "release_date": "1993-08-05",
+    "set_type": "core",
+    "card_count": 289
+  },
+  {
+    "code": "LEB",
+    "name": "Limited Edition Beta",
+    "release_date": "1993-10-01",
+    "set_type": "core",
+    "card_count": 296
+  },
+  {
+    "code": "2ED",
+    "name": "Unlimited Edition",
+    "release_date": "1993-11-01",
+    "set_type": "core",
+    "card_count": 296
+  },
+  {
+    "code": "ARN",
+    "name": "Arabian Nights",
+    "release_date": "1993-11-01",
+    "set_type": "expansion",
+    "card_count": 90
+  },
+  {
+    "code": "ATQ",
+    "name": "Antiquities",
+    "release_date": "1994-02-01",
+    "set_type": "expansion",
+    "card_count": 101
+  },
+  {
+    "code": "3ED",
+    "name": "Revised Edition",
+    "release_date": "1994-04-11",
+    "set_type": "core",
+    "card_count": 301
+  },
+  {
+    "code": "LEG",
+    "name": "Legends",
+    "release_date": "1994-06-01",
+    "set_type": "expansion",
+    "card_count": 302
+  },
+  {
+    "code": "SUM",
+    "name": "Summer Magic / Edgar",
+    "release_date": "1994-06-21",
+    "set_type": "core",
+    "card_count": 301
+  },
+  {
+    "code": "DRK",
+    "name": "The Dark",
+    "release_date": "1994-07-01",
+    "set_type": "expansion",
+    "card_count": 119
+  },
+  {
+    "code": "PHPR",
+    "name": "HarperPrism Book Promos",
+    "release_date": "1994-09-01",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "FEM",
+    "name": "Fallen Empires",
+    "release_date": "1994-10-01",
+    "set_type": "expansion",
+    "card_count": 187
+  },
+  {
+    "code": "PLGM",
+    "name": "DCI Legend Membership",
+    "release_date": "1995-01-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "4ED",
+    "name": "Fourth Edition",
+    "release_date": "1995-03-01",
+    "set_type": "core",
+    "card_count": 374
+  },
+  {
+    "code": "ICE",
+    "name": "Ice Age",
+    "release_date": "1995-05-01",
+    "set_type": "expansion",
+    "card_count": 374
+  },
+  {
+    "code": "CHR",
+    "name": "Chronicles",
+    "release_date": "1995-06-01",
+    "set_type": "supplemental",
+    "card_count": 124
+  },
+  {
+    "code": "PDRC",
+    "name": "Dragon Con",
+    "release_date": "1995-07-15",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "REN",
+    "name": "Renaissance",
+    "release_date": "1995-08-01",
+    "set_type": "supplemental",
+    "card_count": 122
+  },
+  {
+    "code": "RIN",
+    "name": "Rinascimento",
+    "release_date": "1995-08-01",
+    "set_type": "supplemental",
+    "card_count": 69
+  },
+  {
+    "code": "HML",
+    "name": "Homelands",
+    "release_date": "1995-09-01",
+    "set_type": "expansion",
+    "card_count": 139
+  },
+  {
+    "code": "PTC",
+    "name": "Pro Tour Collector Set",
+    "release_date": "1996-05-01",
+    "set_type": "promotional",
+    "card_count": 307
+  },
+  {
+    "code": "ALL",
+    "name": "Alliances",
+    "release_date": "1996-06-10",
+    "set_type": "expansion",
+    "card_count": 193
+  },
+  {
+    "code": "RQS",
+    "name": "Rivals Quick Start Set",
+    "release_date": "1996-07-01",
+    "set_type": "supplemental",
+    "card_count": 65
+  },
+  {
+    "code": "PARL",
+    "name": "Arena League 1996",
+    "release_date": "1996-08-02",
+    "set_type": "promotional",
+    "card_count": 7
+  },
+  {
+    "code": "MIR",
+    "name": "Mirage",
+    "release_date": "1996-08-21",
+    "set_type": "expansion",
+    "card_count": 353
+  },
+  {
+    "code": "MGB",
+    "name": "Multiverse Gift Box",
+    "release_date": "1996-11-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "ITP",
+    "name": "Introductory Two-Player Set",
+    "release_date": "1996-12-31",
+    "set_type": "supplemental",
+    "card_count": 67
+  },
+  {
+    "code": "VIS",
+    "name": "Visions",
+    "release_date": "1997-01-11",
+    "set_type": "expansion",
+    "card_count": 166
+  },
+  {
+    "code": "5ED",
+    "name": "Fifth Edition",
+    "release_date": "1997-03-01",
+    "set_type": "core",
+    "card_count": 458
+  },
+  {
+    "code": "POR",
+    "name": "Portal",
+    "release_date": "1997-05-01",
+    "set_type": "supplemental",
+    "card_count": 256
+  },
+  {
+    "code": "WTH",
+    "name": "Weatherlight",
+    "release_date": "1997-05-31",
+    "set_type": "expansion",
+    "card_count": 167
+  },
+  {
+    "code": "WC97",
+    "name": "World Championship Decks 1997",
+    "release_date": "1997-08-13",
+    "set_type": "promotional",
+    "card_count": 121
+  },
+  {
+    "code": "TMP",
+    "name": "Tempest",
+    "release_date": "1997-10-01",
+    "set_type": "expansion",
+    "card_count": 347
+  },
+  {
+    "code": "PALP",
+    "name": "Asia Pacific Land Program",
+    "release_date": "1997-10-13",
+    "set_type": "promotional",
+    "card_count": 15
+  },
+  {
+    "code": "JGP",
+    "name": "Judge Gift Cards 1998",
+    "release_date": "1998-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "STH",
+    "name": "Stronghold",
+    "release_date": "1998-03-02",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "EXO",
+    "name": "Exodus",
+    "release_date": "1998-06-15",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "P02",
+    "name": "Portal Second Age",
+    "release_date": "1998-06-24",
+    "set_type": "supplemental",
+    "card_count": 165
+  },
+  {
+    "code": "UGL",
+    "name": "Unglued",
+    "release_date": "1998-08-11",
+    "set_type": "joke_set",
+    "card_count": 44
+  },
+  {
+    "code": "WC98",
+    "name": "World Championship Decks 1998",
+    "release_date": "1998-08-12",
+    "set_type": "promotional",
+    "card_count": 107
+  },
+  {
+    "code": "USG",
+    "name": "Urza's Saga",
+    "release_date": "1998-10-12",
+    "set_type": "expansion",
+    "card_count": 357
+  },
+  {
+    "code": "ATH",
+    "name": "Anthologies",
+    "release_date": "1998-11-01",
+    "set_type": "supplemental",
+    "card_count": 85
+  },
+  {
+    "code": "G99",
+    "name": "Judge Gift Cards 1999",
+    "release_date": "1999-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "PAL99",
+    "name": "Arena League 1999",
+    "release_date": "1999-01-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "ULG",
+    "name": "Urza's Legacy",
+    "release_date": "1999-02-15",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "6ED",
+    "name": "Classic Sixth Edition",
+    "release_date": "1999-03-28",
+    "set_type": "core",
+    "card_count": 351
+  },
+  {
+    "code": "PTK",
+    "name": "Portal Three Kingdoms",
+    "release_date": "1999-05-01",
+    "set_type": "supplemental",
+    "card_count": 180
+  },
+  {
+    "code": "UDS",
+    "name": "Urza's Destiny",
+    "release_date": "1999-06-07",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "S99",
+    "name": "Starter 1999",
+    "release_date": "1999-07-01",
+    "set_type": "supplemental",
+    "card_count": 172
+  },
+  {
+    "code": "PWOR",
+    "name": "World Championship Promos",
+    "release_date": "1999-08-04",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "WC99",
+    "name": "World Championship Decks 1999",
+    "release_date": "1999-08-04",
+    "set_type": "promotional",
+    "card_count": 100
+  },
+  {
+    "code": "MMQ",
+    "name": "Mercadian Masques",
+    "release_date": "1999-08-25",
+    "set_type": "expansion",
+    "card_count": 350
+  },
+  {
+    "code": "PWOS",
+    "name": "Wizards of the Coast Online Store",
+    "release_date": "1999-09-04",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "BRB",
+    "name": "Battle Royale Box Set",
+    "release_date": "1999-11-12",
+    "set_type": "supplemental",
+    "card_count": 136
+  },
+  {
+    "code": "FNM",
+    "name": "Friday Night Magic 2000",
+    "release_date": "2000-01-01",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "G00",
+    "name": "Judge Gift Cards 2000",
+    "release_date": "2000-01-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "PAL00",
+    "name": "Arena League 2000",
+    "release_date": "2000-01-01",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "NEM",
+    "name": "Nemesis",
+    "release_date": "2000-01-05",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "PELP",
+    "name": "European Land Program",
+    "release_date": "2000-02-14",
+    "set_type": "promotional",
+    "card_count": 15
+  },
+  {
+    "code": "PCY",
+    "name": "Prophecy",
+    "release_date": "2000-04-27",
+    "set_type": "expansion",
+    "card_count": 144
+  },
+  {
+    "code": "S00",
+    "name": "Starter 2000",
+    "release_date": "2000-07-01",
+    "set_type": "supplemental",
+    "card_count": 20
+  },
+  {
+    "code": "WC00",
+    "name": "World Championship Decks 2000",
+    "release_date": "2000-08-02",
+    "set_type": "promotional",
+    "card_count": 107
+  },
+  {
+    "code": "INV",
+    "name": "Invasion",
+    "release_date": "2000-09-02",
+    "set_type": "expansion",
+    "card_count": 353
+  },
+  {
+    "code": "BTD",
+    "name": "Beatdown Box Set",
+    "release_date": "2000-10-01",
+    "set_type": "supplemental",
+    "card_count": 90
+  },
+  {
+    "code": "F01",
+    "name": "Friday Night Magic 2001",
+    "release_date": "2001-01-01",
+    "set_type": "promotional",
+    "card_count": 7
+  },
+  {
+    "code": "G01",
+    "name": "Judge Gift Cards 2001",
+    "release_date": "2001-01-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "MPR",
+    "name": "Magic Player Rewards 2001",
+    "release_date": "2001-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "PAL01",
+    "name": "Arena League 2001",
+    "release_date": "2001-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "PLS",
+    "name": "Planeshift",
+    "release_date": "2001-01-05",
+    "set_type": "expansion",
+    "card_count": 146
+  },
+  {
+    "code": "7ED",
+    "name": "Seventh Edition",
+    "release_date": "2001-03-11",
+    "set_type": "core",
+    "card_count": 354
+  },
+  {
+    "code": "APC",
+    "name": "Apocalypse",
+    "release_date": "2001-05-01",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "PSDG",
+    "name": "Sega Dreamcast Cards",
+    "release_date": "2001-06-28",
+    "set_type": "supplemental",
+    "card_count": 2
+  },
+  {
+    "code": "WC01",
+    "name": "World Championship Decks 2001",
+    "release_date": "2001-08-08",
+    "set_type": "promotional",
+    "card_count": 128
+  },
+  {
+    "code": "ODY",
+    "name": "Odyssey",
+    "release_date": "2001-09-22",
+    "set_type": "expansion",
+    "card_count": 353
+  },
+  {
+    "code": "DKM",
+    "name": "Deckmasters",
+    "release_date": "2001-12-01",
+    "set_type": "supplemental",
+    "card_count": 58
+  },
+  {
+    "code": "F02",
+    "name": "Friday Night Magic 2002",
+    "release_date": "2002-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G02",
+    "name": "Judge Gift Cards 2002",
+    "release_date": "2002-01-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "PAL02",
+    "name": "Arena League 2002",
+    "release_date": "2002-01-01",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "TOR",
+    "name": "Torment",
+    "release_date": "2002-01-26",
+    "set_type": "expansion",
+    "card_count": 142
+  },
+  {
+    "code": "JUD",
+    "name": "Judgment",
+    "release_date": "2002-05-27",
+    "set_type": "expansion",
+    "card_count": 142
+  },
+  {
+    "code": "PRM",
+    "name": "Magic Online Promos",
+    "release_date": "2002-06-24",
+    "set_type": "promotional",
+    "card_count": 3108
+  },
+  {
+    "code": "WC02",
+    "name": "World Championship Decks 2002",
+    "release_date": "2002-08-14",
+    "set_type": "promotional",
+    "card_count": 143
+  },
+  {
+    "code": "ONS",
+    "name": "Onslaught",
+    "release_date": "2002-10-07",
+    "set_type": "expansion",
+    "card_count": 351
+  },
+  {
+    "code": "F03",
+    "name": "Friday Night Magic 2003",
+    "release_date": "2003-01-01",
+    "set_type": "promotional",
+    "card_count": 13
+  },
+  {
+    "code": "G03",
+    "name": "Judge Gift Cards 2003",
+    "release_date": "2003-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "P03",
+    "name": "Magic Player Rewards 2003",
+    "release_date": "2003-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "PAL03",
+    "name": "Arena League 2003",
+    "release_date": "2003-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "LGN",
+    "name": "Legions",
+    "release_date": "2003-01-25",
+    "set_type": "expansion",
+    "card_count": 145
+  },
+  {
+    "code": "SCG",
+    "name": "Scourge",
+    "release_date": "2003-05-17",
+    "set_type": "expansion",
+    "card_count": 143
+  },
+  {
+    "code": "8ED",
+    "name": "Eighth Edition",
+    "release_date": "2003-07-28",
+    "set_type": "core",
+    "card_count": 359
+  },
+  {
+    "code": "WC03",
+    "name": "World Championship Decks 2003",
+    "release_date": "2003-08-06",
+    "set_type": "promotional",
+    "card_count": 132
+  },
+  {
+    "code": "MRD",
+    "name": "Mirrodin",
+    "release_date": "2003-09-02",
+    "set_type": "expansion",
+    "card_count": 306
+  },
+  {
+    "code": "F04",
+    "name": "Friday Night Magic 2004",
+    "release_date": "2004-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G04",
+    "name": "Judge Gift Cards 2004",
+    "release_date": "2004-01-01",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "P04",
+    "name": "Magic Player Rewards 2004",
+    "release_date": "2004-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "PAL04",
+    "name": "Arena League 2004",
+    "release_date": "2004-01-01",
+    "set_type": "promotional",
+    "card_count": 14
+  },
+  {
+    "code": "DST",
+    "name": "Darksteel",
+    "release_date": "2004-01-06",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "5DN",
+    "name": "Fifth Dawn",
+    "release_date": "2004-05-04",
+    "set_type": "expansion",
+    "card_count": 164
+  },
+  {
+    "code": "CHK",
+    "name": "Champions of Kamigawa",
+    "release_date": "2004-09-01",
+    "set_type": "expansion",
+    "card_count": 306
+  },
+  {
+    "code": "WC04",
+    "name": "World Championship Decks 2004",
+    "release_date": "2004-09-01",
+    "set_type": "promotional",
+    "card_count": 93
+  },
+  {
+    "code": "UNH",
+    "name": "Unhinged",
+    "release_date": "2004-11-20",
+    "set_type": "joke_set",
+    "card_count": 40
+  },
+  {
+    "code": "F05",
+    "name": "Friday Night Magic 2005",
+    "release_date": "2005-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G05",
+    "name": "Judge Gift Cards 2005",
+    "release_date": "2005-01-01",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "P05",
+    "name": "Magic Player Rewards 2005",
+    "release_date": "2005-01-01",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "PAL05",
+    "name": "Arena League 2005",
+    "release_date": "2005-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "BOK",
+    "name": "Betrayers of Kamigawa",
+    "release_date": "2005-01-04",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "SOK",
+    "name": "Saviors of Kamigawa",
+    "release_date": "2005-05-03",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "9ED",
+    "name": "Ninth Edition",
+    "release_date": "2005-07-29",
+    "set_type": "core",
+    "card_count": 358
+  },
+  {
+    "code": "RAV",
+    "name": "Ravnica: City of Guilds",
+    "release_date": "2005-09-24",
+    "set_type": "expansion",
+    "card_count": 306
+  },
+  {
+    "code": "P2HG",
+    "name": "Two-Headed Giant Tournament",
+    "release_date": "2005-12-09",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "DCI",
+    "name": "DCI Promos",
+    "release_date": "2006-01-01",
+    "set_type": "promotional",
+    "card_count": 69
+  },
+  {
+    "code": "F06",
+    "name": "Friday Night Magic 2006",
+    "release_date": "2006-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G06",
+    "name": "Judge Gift Cards 2006",
+    "release_date": "2006-01-01",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "P06",
+    "name": "Magic Player Rewards 2006",
+    "release_date": "2006-01-01",
+    "set_type": "promotional",
+    "card_count": 7
+  },
+  {
+    "code": "PAL06",
+    "name": "Arena League 2006",
+    "release_date": "2006-01-01",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "PHUK",
+    "name": "Hachette UK",
+    "release_date": "2006-01-01",
+    "set_type": "supplemental",
+    "card_count": 60
+  },
+  {
+    "code": "GPT",
+    "name": "Guildpact",
+    "release_date": "2006-01-03",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "DIS",
+    "name": "Dissension",
+    "release_date": "2006-04-05",
+    "set_type": "expansion",
+    "card_count": 180
+  },
+  {
+    "code": "CSP",
+    "name": "Coldsnap",
+    "release_date": "2006-06-21",
+    "set_type": "expansion",
+    "card_count": 155
+  },
+  {
+    "code": "CST",
+    "name": "Coldsnap Theme Decks",
+    "release_date": "2006-07-21",
+    "set_type": "supplemental",
+    "card_count": 62
+  },
+  {
+    "code": "TSB",
+    "name": "Time Spiral Timeshifted",
+    "release_date": "2006-09-09",
+    "set_type": "expansion",
+    "card_count": 121
+  },
+  {
+    "code": "TSP",
+    "name": "Time Spiral",
+    "release_date": "2006-09-09",
+    "set_type": "expansion",
+    "card_count": 301
+  },
+  {
+    "code": "HHO",
+    "name": "Happy Holidays",
+    "release_date": "2006-12-31",
+    "set_type": "joke_set",
+    "card_count": 3
+  },
+  {
+    "code": "F07",
+    "name": "Friday Night Magic 2007",
+    "release_date": "2007-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G07",
+    "name": "Judge Gift Cards 2007",
+    "release_date": "2007-01-01",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "P07",
+    "name": "Magic Player Rewards 2007",
+    "release_date": "2007-01-01",
+    "set_type": "promotional",
+    "card_count": 7
+  },
+  {
+    "code": "PLC",
+    "name": "Planar Chaos",
+    "release_date": "2007-01-02",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "PPRO",
+    "name": "Pro Tour Promos",
+    "release_date": "2007-02-09",
+    "set_type": "promotional",
+    "card_count": 21
+  },
+  {
+    "code": "FUT",
+    "name": "Future Sight",
+    "release_date": "2007-04-04",
+    "set_type": "expansion",
+    "card_count": 180
+  },
+  {
+    "code": "10E",
+    "name": "Tenth Edition",
+    "release_date": "2007-06-14",
+    "set_type": "core",
+    "card_count": 507
+  },
+  {
+    "code": "P10E",
+    "name": "Tenth Edition Promos",
+    "release_date": "2007-07-13",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "ME1",
+    "name": "Masters Edition",
+    "release_date": "2007-09-10",
+    "set_type": "magic_online",
+    "card_count": 195
+  },
+  {
+    "code": "LRW",
+    "name": "Lorwyn",
+    "release_date": "2007-10-12",
+    "set_type": "expansion",
+    "card_count": 301
+  },
+  {
+    "code": "DD1",
+    "name": "Duel Decks: Elves vs. Goblins",
+    "release_date": "2007-11-16",
+    "set_type": "supplemental",
+    "card_count": 62
+  },
+  {
+    "code": "F08",
+    "name": "Friday Night Magic 2008",
+    "release_date": "2008-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G08",
+    "name": "Judge Gift Cards 2008",
+    "release_date": "2008-01-01",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "MOR",
+    "name": "Morningtide",
+    "release_date": "2008-01-01",
+    "set_type": "expansion",
+    "card_count": 150
+  },
+  {
+    "code": "P08",
+    "name": "Magic Player Rewards 2008",
+    "release_date": "2008-01-01",
+    "set_type": "promotional",
+    "card_count": 7
+  },
+  {
+    "code": "PJAS",
+    "name": "Junior APAC Series",
+    "release_date": "2008-01-01",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "PJSE",
+    "name": "Junior Series Europe",
+    "release_date": "2008-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "PSUS",
+    "name": "Junior Super Series",
+    "release_date": "2008-01-01",
+    "set_type": "promotional",
+    "card_count": 18
+  },
+  {
+    "code": "PCMP",
+    "name": "Champs and States",
+    "release_date": "2008-03-29",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "P15A",
+    "name": "15th Anniversary Cards",
+    "release_date": "2008-04-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "SHM",
+    "name": "Shadowmoor",
+    "release_date": "2008-04-02",
+    "set_type": "expansion",
+    "card_count": 302
+  },
+  {
+    "code": "EVE",
+    "name": "Eventide",
+    "release_date": "2008-06-25",
+    "set_type": "expansion",
+    "card_count": 179
+  },
+  {
+    "code": "DRB",
+    "name": "From the Vault: Dragons",
+    "release_date": "2008-08-29",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "ME2",
+    "name": "Masters Edition II",
+    "release_date": "2008-09-22",
+    "set_type": "magic_online",
+    "card_count": 245
+  },
+  {
+    "code": "ALA",
+    "name": "Shards of Alara",
+    "release_date": "2008-10-03",
+    "set_type": "expansion",
+    "card_count": 250
+  },
+  {
+    "code": "PALA",
+    "name": "Shards of Alara Promos",
+    "release_date": "2008-10-03",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "DD2",
+    "name": "Duel Decks: Jace vs. Chandra",
+    "release_date": "2008-11-07",
+    "set_type": "supplemental",
+    "card_count": 64
+  },
+  {
+    "code": "CON",
+    "name": "Conflux",
+    "release_date": "2009-00-31",
+    "set_type": "expansion",
+    "card_count": 145
+  },
+  {
+    "code": "F09",
+    "name": "Friday Night Magic 2009",
+    "release_date": "2009-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G09",
+    "name": "Judge Gift Cards 2009",
+    "release_date": "2009-01-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "P09",
+    "name": "Magic Player Rewards 2009",
+    "release_date": "2009-01-01",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "PDTP",
+    "name": "Duels of the Planeswalkers 2009 Promos",
+    "release_date": "2009-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "ARB",
+    "name": "Alara Reborn",
+    "release_date": "2009-03-25",
+    "set_type": "expansion",
+    "card_count": 145
+  },
+  {
+    "code": "DDC",
+    "name": "Duel Decks: Divine vs. Demonic",
+    "release_date": "2009-04-10",
+    "set_type": "supplemental",
+    "card_count": 62
+  },
+  {
+    "code": "PM10",
+    "name": "Magic 2010 Promos",
+    "release_date": "2009-07-16",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "M10",
+    "name": "Magic 2010",
+    "release_date": "2009-07-17",
+    "set_type": "core",
+    "card_count": 249
+  },
+  {
+    "code": "HOP",
+    "name": "Planechase",
+    "release_date": "2009-08-04",
+    "set_type": "supplemental",
+    "card_count": 169
+  },
+  {
+    "code": "V09",
+    "name": "From the Vault: Exiled",
+    "release_date": "2009-08-28",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "ME3",
+    "name": "Masters Edition III",
+    "release_date": "2009-09-07",
+    "set_type": "magic_online",
+    "card_count": 229
+  },
+  {
+    "code": "PZEN",
+    "name": "Zendikar Promos",
+    "release_date": "2009-10-02",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "ZEN",
+    "name": "Zendikar",
+    "release_date": "2009-10-02",
+    "set_type": "expansion",
+    "card_count": 269
+  },
+  {
+    "code": "DDD",
+    "name": "Duel Decks: Garruk vs. Liliana",
+    "release_date": "2009-10-30",
+    "set_type": "supplemental",
+    "card_count": 63
+  },
+  {
+    "code": "H09",
+    "name": "Premium Deck Series: Slivers",
+    "release_date": "2009-11-01",
+    "set_type": "supplemental",
+    "card_count": 41
+  },
+  {
+    "code": "F10",
+    "name": "Friday Night Magic 2010",
+    "release_date": "2010-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G10",
+    "name": "Judge Gift Cards 2010",
+    "release_date": "2010-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "P10",
+    "name": "Magic Player Rewards 2010",
+    "release_date": "2010-01-01",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "PDP10",
+    "name": "Duels of the Planeswalkers 2010 Promos",
+    "release_date": "2010-01-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "WWK",
+    "name": "Worldwake",
+    "release_date": "2010-01-30",
+    "set_type": "expansion",
+    "card_count": 145
+  },
+  {
+    "code": "ROE",
+    "name": "Rise of the Eldrazi",
+    "release_date": "2010-03-17",
+    "set_type": "expansion",
+    "card_count": 248
+  },
+  {
+    "code": "DDE",
+    "name": "Duel Decks: Phyrexia vs. the Coalition",
+    "release_date": "2010-03-19",
+    "set_type": "supplemental",
+    "card_count": 71
+  },
+  {
+    "code": "DPA",
+    "name": "Duels of the Planeswalkers",
+    "release_date": "2010-06-04",
+    "set_type": "supplemental",
+    "card_count": 113
+  },
+  {
+    "code": "ARC",
+    "name": "Archenemy",
+    "release_date": "2010-06-18",
+    "set_type": "supplemental",
+    "card_count": 150
+  },
+  {
+    "code": "PM11",
+    "name": "Magic 2011 Promos",
+    "release_date": "2010-07-15",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "M11",
+    "name": "Magic 2011",
+    "release_date": "2010-07-16",
+    "set_type": "core",
+    "card_count": 249
+  },
+  {
+    "code": "PROE",
+    "name": "Rise of the Eldrazi Promos",
+    "release_date": "2010-07-30",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "PWWK",
+    "name": "Worldwake Promos",
+    "release_date": "2010-07-30",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "DDF",
+    "name": "Duel Decks: Elspeth vs. Tezzeret",
+    "release_date": "2010-08-03",
+    "set_type": "supplemental",
+    "card_count": 79
+  },
+  {
+    "code": "V10",
+    "name": "From the Vault: Relics",
+    "release_date": "2010-08-27",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "PSOM",
+    "name": "Scars of Mirrodin Promos",
+    "release_date": "2010-09-30",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "SOM",
+    "name": "Scars of Mirrodin",
+    "release_date": "2010-10-01",
+    "set_type": "expansion",
+    "card_count": 249
+  },
+  {
+    "code": "PD2",
+    "name": "Premium Deck Series: Fire and Lightning",
+    "release_date": "2010-11-01",
+    "set_type": "supplemental",
+    "card_count": 34
+  },
+  {
+    "code": "TD0",
+    "name": "Magic Online Theme Decks",
+    "release_date": "2010-11-08",
+    "set_type": "magic_online",
+    "card_count": 196
+  },
+  {
+    "code": "F11",
+    "name": "Friday Night Magic 2011",
+    "release_date": "2011-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "G11",
+    "name": "Judge Gift Cards 2011",
+    "release_date": "2011-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "P11",
+    "name": "Magic Player Rewards 2011",
+    "release_date": "2011-01-01",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PDP12",
+    "name": "Duels of the Planeswalkers 2012 Promos",
+    "release_date": "2011-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "PW11",
+    "name": "Wizards Play Network 2011",
+    "release_date": "2011-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "MBS",
+    "name": "Mirrodin Besieged",
+    "release_date": "2011-01-04",
+    "set_type": "expansion",
+    "card_count": 155
+  },
+  {
+    "code": "ME4",
+    "name": "Masters Edition IV",
+    "release_date": "2011-01-10",
+    "set_type": "magic_online",
+    "card_count": 268
+  },
+  {
+    "code": "PMBS",
+    "name": "Mirrodin Besieged Promos",
+    "release_date": "2011-02-03",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "DDG",
+    "name": "Duel Decks: Knights vs. Dragons",
+    "release_date": "2011-04-01",
+    "set_type": "supplemental",
+    "card_count": 81
+  },
+  {
+    "code": "NPH",
+    "name": "New Phyrexia",
+    "release_date": "2011-04-04",
+    "set_type": "expansion",
+    "card_count": 175
+  },
+  {
+    "code": "PNPH",
+    "name": "New Phyrexia Promos",
+    "release_date": "2011-05-12",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "TD2",
+    "name": "Duel Decks: Mirrodin Pure vs. New Phyrexia",
+    "release_date": "2011-05-14",
+    "set_type": "magic_online",
+    "card_count": 88
+  },
+  {
+    "code": "CMD",
+    "name": "Commander 2011",
+    "release_date": "2011-06-17",
+    "set_type": "supplemental",
+    "card_count": 318
+  },
+  {
+    "code": "PCMD",
+    "name": "Commander 2011 Launch Party",
+    "release_date": "2011-06-17",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PGPX",
+    "name": "Grand Prix Promos",
+    "release_date": "2011-06-17",
+    "set_type": "promotional",
+    "card_count": 20
+  },
+  {
+    "code": "WMC",
+    "name": "World Magic Cup Qualifiers",
+    "release_date": "2011-06-17",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PM12",
+    "name": "Magic 2012 Promos",
+    "release_date": "2011-07-14",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "M12",
+    "name": "Magic 2012",
+    "release_date": "2011-07-15",
+    "set_type": "core",
+    "card_count": 249
+  },
+  {
+    "code": "V11",
+    "name": "From the Vault: Legends",
+    "release_date": "2011-08-26",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "DDH",
+    "name": "Duel Decks: Ajani vs. Nicol Bolas",
+    "release_date": "2011-09-02",
+    "set_type": "supplemental",
+    "card_count": 80
+  },
+  {
+    "code": "PISD",
+    "name": "Innistrad Promos",
+    "release_date": "2011-09-24",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "ISD",
+    "name": "Innistrad",
+    "release_date": "2011-09-30",
+    "set_type": "expansion",
+    "card_count": 264
+  },
+  {
+    "code": "PD3",
+    "name": "Premium Deck Series: Graveborn",
+    "release_date": "2011-11-01",
+    "set_type": "supplemental",
+    "card_count": 30
+  },
+  {
+    "code": "F12",
+    "name": "Friday Night Magic 2012",
+    "release_date": "2012-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "J12",
+    "name": "Judge Gift Cards 2012",
+    "release_date": "2012-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "PDP13",
+    "name": "Duels of the Planeswalkers 2013 Promos",
+    "release_date": "2012-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "PIDW",
+    "name": "IDW Comics Inserts",
+    "release_date": "2012-01-01",
+    "set_type": "promotional",
+    "card_count": 17
+  },
+  {
+    "code": "PW12",
+    "name": "Wizards Play Network 2012",
+    "release_date": "2012-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "DKA",
+    "name": "Dark Ascension",
+    "release_date": "2012-01-03",
+    "set_type": "expansion",
+    "card_count": 158
+  },
+  {
+    "code": "PDKA",
+    "name": "Dark Ascension Promos",
+    "release_date": "2012-01-28",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "DDI",
+    "name": "Duel Decks: Venser vs. Koth",
+    "release_date": "2012-03-30",
+    "set_type": "supplemental",
+    "card_count": 77
+  },
+  {
+    "code": "AVR",
+    "name": "Avacyn Restored",
+    "release_date": "2012-04-04",
+    "set_type": "expansion",
+    "card_count": 244
+  },
+  {
+    "code": "PAVR",
+    "name": "Avacyn Restored Promos",
+    "release_date": "2012-04-28",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "PHEL",
+    "name": "Open the Helvault",
+    "release_date": "2012-04-28",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PC2",
+    "name": "Planechase 2012",
+    "release_date": "2012-06-01",
+    "set_type": "supplemental",
+    "card_count": 156
+  },
+  {
+    "code": "PM13",
+    "name": "Magic 2013 Promos",
+    "release_date": "2012-07-12",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "M13",
+    "name": "Magic 2013",
+    "release_date": "2012-07-13",
+    "set_type": "core",
+    "card_count": 249
+  },
+  {
+    "code": "V12",
+    "name": "From the Vault: Realms",
+    "release_date": "2012-08-31",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "DDJ",
+    "name": "Duel Decks: Izzet vs. Golgari",
+    "release_date": "2012-09-07",
+    "set_type": "supplemental",
+    "card_count": 90
+  },
+  {
+    "code": "PRTR",
+    "name": "Return to Ravnica Promos",
+    "release_date": "2012-10-05",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "RTR",
+    "name": "Return to Ravnica",
+    "release_date": "2012-10-05",
+    "set_type": "expansion",
+    "card_count": 274
+  },
+  {
+    "code": "CM1",
+    "name": "Commander's Arsenal",
+    "release_date": "2012-11-02",
+    "set_type": "supplemental",
+    "card_count": 18
+  },
+  {
+    "code": "F13",
+    "name": "Friday Night Magic 2013",
+    "release_date": "2013-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "J13",
+    "name": "Judge Gift Cards 2013",
+    "release_date": "2013-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "PDP14",
+    "name": "Duels of the Planeswalkers 2014 Promos",
+    "release_date": "2013-01-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "PGTC",
+    "name": "Gatecrash Promos",
+    "release_date": "2013-01-26",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "GTC",
+    "name": "Gatecrash",
+    "release_date": "2013-02-01",
+    "set_type": "expansion",
+    "card_count": 249
+  },
+  {
+    "code": "DDK",
+    "name": "Duel Decks: Sorin vs. Tibalt",
+    "release_date": "2013-03-15",
+    "set_type": "supplemental",
+    "card_count": 80
+  },
+  {
+    "code": "PDGM",
+    "name": "Dragon's Maze Promos",
+    "release_date": "2013-04-27",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "DGM",
+    "name": "Dragon's Maze",
+    "release_date": "2013-05-03",
+    "set_type": "expansion",
+    "card_count": 155
+  },
+  {
+    "code": "MMA",
+    "name": "Modern Masters",
+    "release_date": "2013-06-07",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 229
+  },
+  {
+    "code": "PM14",
+    "name": "Magic 2014 Promos",
+    "release_date": "2013-07-18",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PSDC",
+    "name": "San Diego Comic-Con 2013",
+    "release_date": "2013-07-18",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "M14",
+    "name": "Magic 2014",
+    "release_date": "2013-07-19",
+    "set_type": "core",
+    "card_count": 249
+  },
+  {
+    "code": "V13",
+    "name": "From the Vault: Twenty",
+    "release_date": "2013-08-23",
+    "set_type": "supplemental",
+    "card_count": 20
+  },
+  {
+    "code": "DDL",
+    "name": "Duel Decks: Heroes vs. Monsters",
+    "release_date": "2013-09-06",
+    "set_type": "supplemental",
+    "card_count": 81
+  },
+  {
+    "code": "PTHS",
+    "name": "Theros Promos",
+    "release_date": "2013-09-21",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "THS",
+    "name": "Theros",
+    "release_date": "2013-09-27",
+    "set_type": "expansion",
+    "card_count": 249
+  },
+  {
+    "code": "C13",
+    "name": "Commander 2013",
+    "release_date": "2013-11-01",
+    "set_type": "supplemental",
+    "card_count": 356
+  },
+  {
+    "code": "F14",
+    "name": "Friday Night Magic 2014",
+    "release_date": "2014-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "J14",
+    "name": "Judge Gift Cards 2014",
+    "release_date": "2014-01-01",
+    "set_type": "promotional",
+    "card_count": 14
+  },
+  {
+    "code": "PDP15",
+    "name": "Duels of the Planeswalkers 2015 Promos",
+    "release_date": "2014-01-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "PBNG",
+    "name": "Born of the Gods Promos",
+    "release_date": "2014-02-01",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "BNG",
+    "name": "Born of the Gods",
+    "release_date": "2014-02-07",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "DDM",
+    "name": "Duel Decks: Jace vs. Vraska",
+    "release_date": "2014-03-14",
+    "set_type": "supplemental",
+    "card_count": 88
+  },
+  {
+    "code": "PJOU",
+    "name": "Journey into Nyx Promos",
+    "release_date": "2014-04-26",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "JOU",
+    "name": "Journey into Nyx",
+    "release_date": "2014-05-02",
+    "set_type": "expansion",
+    "card_count": 165
+  },
+  {
+    "code": "MD1",
+    "name": "Modern Event Deck 2014",
+    "release_date": "2014-05-30",
+    "set_type": "promotional",
+    "card_count": 26
+  },
+  {
+    "code": "CNS",
+    "name": "Conspiracy",
+    "release_date": "2014-06-06",
+    "set_type": "supplemental",
+    "card_count": 191
+  },
+  {
+    "code": "VMA",
+    "name": "Vintage Masters",
+    "release_date": "2014-06-16",
+    "set_type": "magic_online",
+    "card_count": 325
+  },
+  {
+    "code": "PS14",
+    "name": "San Diego Comic-Con 2014",
+    "release_date": "2014-07-08",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "PM15",
+    "name": "Magic 2015 Promos",
+    "release_date": "2014-07-17",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "CP1",
+    "name": "Magic 2015 Clash Pack",
+    "release_date": "2014-07-18",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "M15",
+    "name": "Magic 2015",
+    "release_date": "2014-07-18",
+    "set_type": "core",
+    "card_count": 284
+  },
+  {
+    "code": "V14",
+    "name": "From the Vault: Annihilation",
+    "release_date": "2014-08-22",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "DDN",
+    "name": "Duel Decks: Speed vs. Cunning",
+    "release_date": "2014-09-05",
+    "set_type": "supplemental",
+    "card_count": 81
+  },
+  {
+    "code": "KTK",
+    "name": "Khans of Tarkir",
+    "release_date": "2014-09-26",
+    "set_type": "expansion",
+    "card_count": 293
+  },
+  {
+    "code": "PKTK",
+    "name": "Khans of Tarkir Promos",
+    "release_date": "2014-09-27",
+    "set_type": "promotional",
+    "card_count": 50
+  },
+  {
+    "code": "C14",
+    "name": "Commander 2014",
+    "release_date": "2014-11-07",
+    "set_type": "supplemental",
+    "card_count": 337
+  },
+  {
+    "code": "DVD",
+    "name": "Duel Decks Anthology: Divine vs. Demonic",
+    "release_date": "2014-12-05",
+    "set_type": "supplemental",
+    "card_count": 62
+  },
+  {
+    "code": "EVG",
+    "name": "Duel Decks Anthology: Elves vs. Goblins",
+    "release_date": "2014-12-05",
+    "set_type": "supplemental",
+    "card_count": 62
+  },
+  {
+    "code": "GVL",
+    "name": "Duel Decks Anthology: Garruk vs. Liliana",
+    "release_date": "2014-12-05",
+    "set_type": "supplemental",
+    "card_count": 63
+  },
+  {
+    "code": "JVC",
+    "name": "Duel Decks Anthology: Jace vs. Chandra",
+    "release_date": "2014-12-05",
+    "set_type": "supplemental",
+    "card_count": 62
+  },
+  {
+    "code": "F15",
+    "name": "Friday Night Magic 2015",
+    "release_date": "2015-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "J15",
+    "name": "Judge Gift Cards 2015",
+    "release_date": "2015-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "UGIN",
+    "name": "Ugin's Fate",
+    "release_date": "2015-01-16",
+    "set_type": "promotional",
+    "card_count": 26
+  },
+  {
+    "code": "CP2",
+    "name": "Fate Reforged Clash Pack",
+    "release_date": "2015-01-23",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "FRF",
+    "name": "Fate Reforged",
+    "release_date": "2015-01-23",
+    "set_type": "expansion",
+    "card_count": 185
+  },
+  {
+    "code": "PURL",
+    "name": "URL/Convention Promos",
+    "release_date": "2015-01-23",
+    "set_type": "promotional",
+    "card_count": 14
+  },
+  {
+    "code": "PFRF",
+    "name": "Fate Reforged Promos",
+    "release_date": "2015-01-24",
+    "set_type": "promotional",
+    "card_count": 39
+  },
+  {
+    "code": "DDO",
+    "name": "Duel Decks: Elspeth vs. Kiora",
+    "release_date": "2015-02-27",
+    "set_type": "supplemental",
+    "card_count": 65
+  },
+  {
+    "code": "DTK",
+    "name": "Dragons of Tarkir",
+    "release_date": "2015-03-27",
+    "set_type": "expansion",
+    "card_count": 264
+  },
+  {
+    "code": "PDTK",
+    "name": "Dragons of Tarkir Promos",
+    "release_date": "2015-03-28",
+    "set_type": "promotional",
+    "card_count": 49
+  },
+  {
+    "code": "PTKDF",
+    "name": "Tarkir Dragonfury",
+    "release_date": "2015-04-03",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "TPR",
+    "name": "Tempest Remastered",
+    "release_date": "2015-05-06",
+    "set_type": "magic_online",
+    "card_count": 269
+  },
+  {
+    "code": "MM2",
+    "name": "Modern Masters 2015",
+    "release_date": "2015-05-22",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 249
+  },
+  {
+    "code": "PS15",
+    "name": "San Diego Comic-Con 2015",
+    "release_date": "2015-07-09",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "CP3",
+    "name": "Magic Origins Clash Pack",
+    "release_date": "2015-07-17",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "ORI",
+    "name": "Magic Origins",
+    "release_date": "2015-07-17",
+    "set_type": "core",
+    "card_count": 288
+  },
+  {
+    "code": "PORI",
+    "name": "Magic Origins Promos",
+    "release_date": "2015-07-17",
+    "set_type": "promotional",
+    "card_count": 49
+  },
+  {
+    "code": "V15",
+    "name": "From the Vault: Angels",
+    "release_date": "2015-08-21",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "DDP",
+    "name": "Duel Decks: Zendikar vs. Eldrazi",
+    "release_date": "2015-08-28",
+    "set_type": "supplemental",
+    "card_count": 75
+  },
+  {
+    "code": "BFZ",
+    "name": "Battle for Zendikar",
+    "release_date": "2015-10-02",
+    "set_type": "expansion",
+    "card_count": 299
+  },
+  {
+    "code": "EXP",
+    "name": "Zendikar Expeditions",
+    "release_date": "2015-10-02",
+    "set_type": "promotional",
+    "card_count": 45
+  },
+  {
+    "code": "PSS1",
+    "name": "BFZ Standard Series",
+    "release_date": "2015-10-02",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PBFZ",
+    "name": "Battle for Zendikar Promos",
+    "release_date": "2015-10-03",
+    "set_type": "promotional",
+    "card_count": 78
+  },
+  {
+    "code": "C15",
+    "name": "Commander 2015",
+    "release_date": "2015-11-13",
+    "set_type": "supplemental",
+    "card_count": 342
+  },
+  {
+    "code": "PZ1",
+    "name": "Legendary Cube Prize Pack",
+    "release_date": "2015-11-18",
+    "set_type": "magic_online",
+    "card_count": 149
+  },
+  {
+    "code": "F16",
+    "name": "Friday Night Magic 2016",
+    "release_date": "2016-01-01",
+    "set_type": "promotional",
+    "card_count": 12
+  },
+  {
+    "code": "J16",
+    "name": "Judge Gift Cards 2016",
+    "release_date": "2016-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "OGW",
+    "name": "Oath of the Gatewatch",
+    "release_date": "2016-01-22",
+    "set_type": "expansion",
+    "card_count": 187
+  },
+  {
+    "code": "POGW",
+    "name": "Oath of the Gatewatch Promos",
+    "release_date": "2016-01-23",
+    "set_type": "promotional",
+    "card_count": 63
+  },
+  {
+    "code": "DDQ",
+    "name": "Duel Decks: Blessed vs. Cursed",
+    "release_date": "2016-02-26",
+    "set_type": "supplemental",
+    "card_count": 76
+  },
+  {
+    "code": "W16",
+    "name": "Welcome Deck 2016",
+    "release_date": "2016-03-08",
+    "set_type": "supplemental_standard_legal",
+    "card_count": 16
+  },
+  {
+    "code": "SOI",
+    "name": "Shadows over Innistrad",
+    "release_date": "2016-04-08",
+    "set_type": "expansion",
+    "card_count": 302
+  },
+  {
+    "code": "PSOI",
+    "name": "Shadows over Innistrad Promos",
+    "release_date": "2016-04-09",
+    "set_type": "promotional",
+    "card_count": 90
+  },
+  {
+    "code": "EMA",
+    "name": "Eternal Masters",
+    "release_date": "2016-06-10",
+    "set_type": "supplemental",
+    "card_count": 249
+  },
+  {
+    "code": "EMN",
+    "name": "Eldritch Moon",
+    "release_date": "2016-07-22",
+    "set_type": "expansion",
+    "card_count": 208
+  },
+  {
+    "code": "PEMN",
+    "name": "Eldritch Moon Promos",
+    "release_date": "2016-07-22",
+    "set_type": "promotional",
+    "card_count": 72
+  },
+  {
+    "code": "V16",
+    "name": "From the Vault: Lore",
+    "release_date": "2016-08-19",
+    "set_type": "supplemental",
+    "card_count": 15
+  },
+  {
+    "code": "CN2",
+    "name": "Conspiracy: Take the Crown",
+    "release_date": "2016-08-26",
+    "set_type": "supplemental",
+    "card_count": 197
+  },
+  {
+    "code": "DDR",
+    "name": "Duel Decks: Nissa vs. Ob Nixilis",
+    "release_date": "2016-09-02",
+    "set_type": "supplemental",
+    "card_count": 70
+  },
+  {
+    "code": "KLD",
+    "name": "Kaladesh",
+    "release_date": "2016-09-30",
+    "set_type": "expansion",
+    "card_count": 278
+  },
+  {
+    "code": "MPS",
+    "name": "Kaladesh Inventions",
+    "release_date": "2016-09-30",
+    "set_type": "promotional",
+    "card_count": 54
+  },
+  {
+    "code": "PKLD",
+    "name": "Kaladesh Promos",
+    "release_date": "2016-09-30",
+    "set_type": "promotional",
+    "card_count": 75
+  },
+  {
+    "code": "PS16",
+    "name": "San Diego Comic-Con 2016",
+    "release_date": "2016-10-01",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "C16",
+    "name": "Commander 2016",
+    "release_date": "2016-11-11",
+    "set_type": "supplemental",
+    "card_count": 351
+  },
+  {
+    "code": "PCA",
+    "name": "Planechase Anthology",
+    "release_date": "2016-11-25",
+    "set_type": "supplemental",
+    "card_count": 156
+  },
+  {
+    "code": "SWS",
+    "name": "Star Wars",
+    "release_date": "2016-12-12",
+    "set_type": "custom_set",
+    "card_count": 373
+  },
+  {
+    "code": "F17",
+    "name": "Friday Night Magic 2017",
+    "release_date": "2017-01-01",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "J17",
+    "name": "Judge Gift Cards 2017",
+    "release_date": "2017-01-01",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "AER",
+    "name": "Aether Revolt",
+    "release_date": "2017-01-20",
+    "set_type": "expansion",
+    "card_count": 197
+  },
+  {
+    "code": "PAER",
+    "name": "Aether Revolt Promos",
+    "release_date": "2017-01-21",
+    "set_type": "promotional",
+    "card_count": 60
+  },
+  {
+    "code": "MM3",
+    "name": "Modern Masters 2017",
+    "release_date": "2017-03-17",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 249
+  },
+  {
+    "code": "DDS",
+    "name": "Duel Decks: Mind vs. Might",
+    "release_date": "2017-03-31",
+    "set_type": "supplemental",
+    "card_count": 65
+  },
+  {
+    "code": "W17",
+    "name": "Welcome Deck 2017",
+    "release_date": "2017-04-15",
+    "set_type": "supplemental_standard_legal",
+    "card_count": 30
+  },
+  {
+    "code": "AKH",
+    "name": "Amonkhet",
+    "release_date": "2017-04-28",
+    "set_type": "expansion",
+    "card_count": 287
+  },
+  {
+    "code": "MP2",
+    "name": "Amonkhet Invocations",
+    "release_date": "2017-04-28",
+    "set_type": "promotional",
+    "card_count": 54
+  },
+  {
+    "code": "PAKH",
+    "name": "Amonkhet Promos",
+    "release_date": "2017-04-28",
+    "set_type": "promotional",
+    "card_count": 76
+  },
+  {
+    "code": "CMA",
+    "name": "Commander Anthology",
+    "release_date": "2017-06-09",
+    "set_type": "supplemental",
+    "card_count": 320
+  },
+  {
+    "code": "E01",
+    "name": "Archenemy: Nicol Bolas",
+    "release_date": "2017-06-16",
+    "set_type": "supplemental",
+    "card_count": 106
+  },
+  {
+    "code": "HOU",
+    "name": "Hour of Devastation",
+    "release_date": "2017-07-14",
+    "set_type": "expansion",
+    "card_count": 209
+  },
+  {
+    "code": "PHOU",
+    "name": "Hour of Devastation Promos",
+    "release_date": "2017-07-14",
+    "set_type": "promotional",
+    "card_count": 59
+  },
+  {
+    "code": "PS17",
+    "name": "San Diego Comic-Con 2017",
+    "release_date": "2017-07-20",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "C17",
+    "name": "Commander 2017",
+    "release_date": "2017-08-25",
+    "set_type": "supplemental",
+    "card_count": 309
+  },
+  {
+    "code": "H17",
+    "name": "HasCon 2017",
+    "release_date": "2017-09-08",
+    "set_type": "joke_set",
+    "card_count": 0
+  },
+  {
+    "code": "PHTR",
+    "name": "2016 Heroes of the Realm",
+    "release_date": "2017-09-20",
+    "set_type": "joke_set",
+    "card_count": 3
+  },
+  {
+    "code": "PSS2",
+    "name": "XLN Standard Showdown",
+    "release_date": "2017-09-29",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PXLN",
+    "name": "Ixalan Promos",
+    "release_date": "2017-09-29",
+    "set_type": "promotional",
+    "card_count": 120
+  },
+  {
+    "code": "XLN",
+    "name": "Ixalan",
+    "release_date": "2017-09-29",
+    "set_type": "expansion",
+    "card_count": 289
+  },
+  {
+    "code": "G17",
+    "name": "2017 Gift Pack",
+    "release_date": "2017-10-20",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "DDT",
+    "name": "Duel Decks: Merfolk vs. Goblins",
+    "release_date": "2017-11-10",
+    "set_type": "supplemental",
+    "card_count": 63
+  },
+  {
+    "code": "PUST",
+    "name": "Unstable Promos",
+    "release_date": "2017-11-13",
+    "set_type": "joke_set",
+    "card_count": 1
+  },
+  {
+    "code": "IMA",
+    "name": "Iconic Masters",
+    "release_date": "2017-11-17",
+    "set_type": "supplemental",
+    "card_count": 249
+  },
+  {
+    "code": "E02",
+    "name": "Explorers of Ixalan",
+    "release_date": "2017-11-24",
+    "set_type": "supplemental",
+    "card_count": 47
+  },
+  {
+    "code": "PXTC",
+    "name": "XLN Treasure Chest",
+    "release_date": "2017-11-24",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "V17",
+    "name": "From the Vault: Transform",
+    "release_date": "2017-11-24",
+    "set_type": "supplemental",
+    "card_count": 16
+  },
+  {
+    "code": "UST",
+    "name": "Unstable",
+    "release_date": "2017-12-08",
+    "set_type": "joke_set",
+    "card_count": 63
+  },
+  {
+    "code": "J18",
+    "name": "Judge Gift Cards 2018",
+    "release_date": "2018-01-01",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "PRIX",
+    "name": "Rivals of Ixalan Promos",
+    "release_date": "2018-01-19",
+    "set_type": "promotional",
+    "card_count": 95
+  },
+  {
+    "code": "RIX",
+    "name": "Rivals of Ixalan",
+    "release_date": "2018-01-19",
+    "set_type": "expansion",
+    "card_count": 205
+  },
+  {
+    "code": "PNAT",
+    "name": "Nationals Promos",
+    "release_date": "2018-01-25",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "A25",
+    "name": "Masters 25",
+    "release_date": "2018-03-16",
+    "set_type": "supplemental",
+    "card_count": 249
+  },
+  {
+    "code": "DDU",
+    "name": "Duel Decks: Elves vs. Inventors",
+    "release_date": "2018-04-06",
+    "set_type": "supplemental",
+    "card_count": 76
+  },
+  {
+    "code": "DOM",
+    "name": "Dominaria",
+    "release_date": "2018-04-27",
+    "set_type": "expansion",
+    "card_count": 280
+  },
+  {
+    "code": "PDOM",
+    "name": "Dominaria Promos",
+    "release_date": "2018-04-27",
+    "set_type": "promotional",
+    "card_count": 118
+  },
+  {
+    "code": "BBD",
+    "name": "Battlebond",
+    "release_date": "2018-06-08",
+    "set_type": "supplemental",
+    "card_count": 256
+  },
+  {
+    "code": "CM2",
+    "name": "Commander Anthology Volume II",
+    "release_date": "2018-06-08",
+    "set_type": "supplemental",
+    "card_count": 312
+  },
+  {
+    "code": "PBBD",
+    "name": "Battlebond Promos",
+    "release_date": "2018-06-09",
+    "set_type": "promotional",
+    "card_count": 22
+  },
+  {
+    "code": "SS1",
+    "name": "Signature Spellbook: Jace",
+    "release_date": "2018-06-15",
+    "set_type": "supplemental",
+    "card_count": 8
+  },
+  {
+    "code": "GS1",
+    "name": "Global Series Jiang Yanggu & Mu Yanling",
+    "release_date": "2018-06-22",
+    "set_type": "supplemental",
+    "card_count": 40
+  },
+  {
+    "code": "M19",
+    "name": "Core Set 2019",
+    "release_date": "2018-07-13",
+    "set_type": "core",
+    "card_count": 314
+  },
+  {
+    "code": "PM19",
+    "name": "Core Set 2019 Promos",
+    "release_date": "2018-07-13",
+    "set_type": "promotional",
+    "card_count": 92
+  },
+  {
+    "code": "PSS3",
+    "name": "M19 Standard Showdown",
+    "release_date": "2018-07-13",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "ANA",
+    "name": "Arena New Player Experience",
+    "release_date": "2018-07-14",
+    "set_type": "magic_arena",
+    "card_count": 53
+  },
+  {
+    "code": "OANA",
+    "name": "Arena New Player Experience Cards",
+    "release_date": "2018-07-14",
+    "set_type": "magic_arena",
+    "card_count": 14
+  },
+  {
+    "code": "XANA",
+    "name": "Arena New Player Experience Extras",
+    "release_date": "2018-07-14",
+    "set_type": "magic_arena",
+    "card_count": 20
+  },
+  {
+    "code": "PS18",
+    "name": "San Diego Comic-Con 2018",
+    "release_date": "2018-07-19",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PH17",
+    "name": "2017 Heroes of the Realm",
+    "release_date": "2018-08-01",
+    "set_type": "joke_set",
+    "card_count": 1
+  },
+  {
+    "code": "C18",
+    "name": "Commander 2018",
+    "release_date": "2018-08-10",
+    "set_type": "supplemental",
+    "card_count": 307
+  },
+  {
+    "code": "GRN",
+    "name": "Guilds of Ravnica",
+    "release_date": "2018-10-05",
+    "set_type": "expansion",
+    "card_count": 273
+  },
+  {
+    "code": "MED",
+    "name": "Mythic Edition",
+    "release_date": "2018-10-05",
+    "set_type": "supplemental",
+    "card_count": 24
+  },
+  {
+    "code": "PGRN",
+    "name": "Guilds of Ravnica Promos",
+    "release_date": "2018-10-05",
+    "set_type": "promotional",
+    "card_count": 67
+  },
+  {
+    "code": "PRWK",
+    "name": "GRN Ravnica Weekend",
+    "release_date": "2018-10-05",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "GK1",
+    "name": "GRN Guild Kit",
+    "release_date": "2018-11-02",
+    "set_type": "supplemental",
+    "card_count": 127
+  },
+  {
+    "code": "G18",
+    "name": "M19 Gift Pack",
+    "release_date": "2018-11-16",
+    "set_type": "supplemental_standard_legal",
+    "card_count": 5
+  },
+  {
+    "code": "GNT",
+    "name": "Game Night",
+    "release_date": "2018-11-16",
+    "set_type": "supplemental",
+    "card_count": 68
+  },
+  {
+    "code": "PZ2",
+    "name": "Treasure Chest",
+    "release_date": "2018-12-06",
+    "set_type": "magic_online",
+    "card_count": 282
+  },
+  {
+    "code": "PUMA",
+    "name": "Ultimate Box Topper",
+    "release_date": "2018-12-07",
+    "set_type": "promotional",
+    "card_count": 40
+  },
+  {
+    "code": "UMA",
+    "name": "Ultimate Masters",
+    "release_date": "2018-12-07",
+    "set_type": "supplemental",
+    "card_count": 254
+  },
+  {
+    "code": "PF19",
+    "name": "MagicFest 2019",
+    "release_date": "2019-01-01",
+    "set_type": "promotional",
+    "card_count": 7
+  },
+  {
+    "code": "PRNA",
+    "name": "Ravnica Allegiance Promos",
+    "release_date": "2019-01-25",
+    "set_type": "promotional",
+    "card_count": 80
+  },
+  {
+    "code": "RNA",
+    "name": "Ravnica Allegiance",
+    "release_date": "2019-01-25",
+    "set_type": "expansion",
+    "card_count": 273
+  },
+  {
+    "code": "GK2",
+    "name": "RNA Guild Kit",
+    "release_date": "2019-02-15",
+    "set_type": "supplemental",
+    "card_count": 133
+  },
+  {
+    "code": "PRW2",
+    "name": "RNA Ravnica Weekend",
+    "release_date": "2019-02-16",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "J19",
+    "name": "Judge Gift Cards 2019",
+    "release_date": "2019-04-10",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "WAR",
+    "name": "War of the Spark",
+    "release_date": "2019-05-03",
+    "set_type": "expansion",
+    "card_count": 311
+  },
+  {
+    "code": "PWAR",
+    "name": "War of the Spark Promos",
+    "release_date": "2019-05-04",
+    "set_type": "promotional",
+    "card_count": 174
+  },
+  {
+    "code": "MH1",
+    "name": "Modern Horizons",
+    "release_date": "2019-06-14",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 255
+  },
+  {
+    "code": "PMH1",
+    "name": "Modern Horizons Promos",
+    "release_date": "2019-06-14",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "SS2",
+    "name": "Signature Spellbook: Gideon",
+    "release_date": "2019-06-28",
+    "set_type": "supplemental",
+    "card_count": 8
+  },
+  {
+    "code": "M20",
+    "name": "Core Set 2020",
+    "release_date": "2019-07-12",
+    "set_type": "core",
+    "card_count": 345
+  },
+  {
+    "code": "PM20",
+    "name": "Core Set 2020 Promos",
+    "release_date": "2019-07-12",
+    "set_type": "promotional",
+    "card_count": 143
+  },
+  {
+    "code": "PPP1",
+    "name": "M20 Promo Packs",
+    "release_date": "2019-07-12",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PS19",
+    "name": "San Diego Comic-Con 2019",
+    "release_date": "2019-07-18",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "C19",
+    "name": "Commander 2019",
+    "release_date": "2019-08-23",
+    "set_type": "supplemental",
+    "card_count": 302
+  },
+  {
+    "code": "PWCS",
+    "name": "Planeswalker Championship Promos",
+    "release_date": "2019-10-01",
+    "set_type": "promotional",
+    "card_count": 46
+  },
+  {
+    "code": "ELD",
+    "name": "Throne of Eldraine",
+    "release_date": "2019-10-04",
+    "set_type": "expansion",
+    "card_count": 397
+  },
+  {
+    "code": "PELD",
+    "name": "Throne of Eldraine Promos",
+    "release_date": "2019-10-04",
+    "set_type": "promotional",
+    "card_count": 136
+  },
+  {
+    "code": "OLGC",
+    "name": "Legacy Championship",
+    "release_date": "2019-11-03",
+    "set_type": "promotional",
+    "card_count": 27
+  },
+  {
+    "code": "OVNT",
+    "name": "Vintage Championship",
+    "release_date": "2019-11-03",
+    "set_type": "promotional",
+    "card_count": 35
+  },
+  {
+    "code": "CMB1",
+    "name": "Mystery Booster Playtest Cards 2019",
+    "release_date": "2019-11-07",
+    "set_type": "joke_set",
+    "card_count": 10
+  },
+  {
+    "code": "MB1",
+    "name": "Mystery Booster",
+    "release_date": "2019-11-07",
+    "set_type": "remix",
+    "card_count": 2
+  },
+  {
+    "code": "GN2",
+    "name": "Game Night 2019",
+    "release_date": "2019-11-15",
+    "set_type": "supplemental",
+    "card_count": 64
+  },
+  {
+    "code": "HA1",
+    "name": "Historic Anthology 1",
+    "release_date": "2019-11-21",
+    "set_type": "magic_arena",
+    "card_count": 20
+  },
+  {
+    "code": "J20",
+    "name": "Judge Gift Cards 2020",
+    "release_date": "2020-01-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "PF20",
+    "name": "MagicFest 2020",
+    "release_date": "2020-01-01",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "PTHB",
+    "name": "Theros Beyond Death Promos",
+    "release_date": "2020-01-24",
+    "set_type": "promotional",
+    "card_count": 136
+  },
+  {
+    "code": "THB",
+    "name": "Theros Beyond Death",
+    "release_date": "2020-01-24",
+    "set_type": "expansion",
+    "card_count": 358
+  },
+  {
+    "code": "PANA",
+    "name": "MTG Arena Promos",
+    "release_date": "2020-02-15",
+    "set_type": "magic_arena",
+    "card_count": 57
+  },
+  {
+    "code": "UND",
+    "name": "Unsanctioned",
+    "release_date": "2020-02-29",
+    "set_type": "joke_set",
+    "card_count": 96
+  },
+  {
+    "code": "HA2",
+    "name": "Historic Anthology 2",
+    "release_date": "2020-03-12",
+    "set_type": "magic_arena",
+    "card_count": 25
+  },
+  {
+    "code": "SLD",
+    "name": "Secret Lair Drop",
+    "release_date": "2020-03-12",
+    "set_type": "promotional",
+    "card_count": 2881
+  },
+  {
+    "code": "PMEI",
+    "name": "Media and Collaboration Promos",
+    "release_date": "2020-03-26",
+    "set_type": "promotional",
+    "card_count": 91
+  },
+  {
+    "code": "C20",
+    "name": "Commander 2020",
+    "release_date": "2020-04-24",
+    "set_type": "supplemental",
+    "card_count": 322
+  },
+  {
+    "code": "IKO",
+    "name": "Ikoria: Lair of Behemoths",
+    "release_date": "2020-04-24",
+    "set_type": "expansion",
+    "card_count": 387
+  },
+  {
+    "code": "PLG20",
+    "name": "Love Your LGS 2020",
+    "release_date": "2020-05-18",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "HA3",
+    "name": "Historic Anthology 3",
+    "release_date": "2020-05-21",
+    "set_type": "magic_arena",
+    "card_count": 27
+  },
+  {
+    "code": "SLU",
+    "name": "Secret Lair: Ultimate Edition",
+    "release_date": "2020-05-29",
+    "set_type": "promotional",
+    "card_count": 16
+  },
+  {
+    "code": "SS3",
+    "name": "Signature Spellbook: Chandra",
+    "release_date": "2020-06-26",
+    "set_type": "supplemental",
+    "card_count": 8
+  },
+  {
+    "code": "M21",
+    "name": "Core Set 2021",
+    "release_date": "2020-07-03",
+    "set_type": "core",
+    "card_count": 397
+  },
+  {
+    "code": "2X2",
+    "name": "Double Masters 2022",
+    "release_date": "2020-07-08",
+    "set_type": "supplemental",
+    "card_count": 578
+  },
+  {
+    "code": "JMP",
+    "name": "Jumpstart",
+    "release_date": "2020-07-17",
+    "set_type": "supplemental",
+    "card_count": 497
+  },
+  {
+    "code": "PH19",
+    "name": "2019 Heroes of the Realm",
+    "release_date": "2020-08-01",
+    "set_type": "joke_set",
+    "card_count": 1
+  },
+  {
+    "code": "2XM",
+    "name": "Double Masters",
+    "release_date": "2020-08-07",
+    "set_type": "supplemental",
+    "card_count": 384
+  },
+  {
+    "code": "AKR",
+    "name": "Amonkhet Remastered",
+    "release_date": "2020-08-13",
+    "set_type": "magic_arena",
+    "card_count": 339
+  },
+  {
+    "code": "ANB",
+    "name": "Arena Beginner Set",
+    "release_date": "2020-08-13",
+    "set_type": "magic_arena",
+    "card_count": 118
+  },
+  {
+    "code": "ZNC",
+    "name": "Zendikar Rising Commander",
+    "release_date": "2020-09-25",
+    "set_type": "supplemental",
+    "card_count": 142
+  },
+  {
+    "code": "ZNE",
+    "name": "Zendikar Rising Expeditions",
+    "release_date": "2020-09-25",
+    "set_type": "promotional",
+    "card_count": 30
+  },
+  {
+    "code": "ZNR",
+    "name": "Zendikar Rising",
+    "release_date": "2020-09-25",
+    "set_type": "expansion",
+    "card_count": 391
+  },
+  {
+    "code": "CMR",
+    "name": "Commander Legends",
+    "release_date": "2020-11-01",
+    "set_type": "supplemental",
+    "card_count": 718
+  },
+  {
+    "code": "KLR",
+    "name": "Kaladesh Remastered",
+    "release_date": "2020-11-12",
+    "set_type": "magic_arena",
+    "card_count": 302
+  },
+  {
+    "code": "J22",
+    "name": "Jumpstart 2022",
+    "release_date": "2020-12-02",
+    "set_type": "supplemental",
+    "card_count": 835
+  },
+  {
+    "code": "CC1",
+    "name": "Commander Collection: Green",
+    "release_date": "2020-12-04",
+    "set_type": "supplemental",
+    "card_count": 8
+  },
+  {
+    "code": "PJ21",
+    "name": "Judge Gift Cards 2021",
+    "release_date": "2021-01-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "PL21",
+    "name": "Year of the Ox 2021",
+    "release_date": "2021-01-25",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "DBL",
+    "name": "Innistrad: Double Feature",
+    "release_date": "2021-01-28",
+    "set_type": "supplemental",
+    "card_count": 535
+  },
+  {
+    "code": "KHC",
+    "name": "Kaldheim Commander",
+    "release_date": "2021-02-05",
+    "set_type": "supplemental",
+    "card_count": 119
+  },
+  {
+    "code": "KHM",
+    "name": "Kaldheim",
+    "release_date": "2021-02-05",
+    "set_type": "expansion",
+    "card_count": 407
+  },
+  {
+    "code": "HA4",
+    "name": "Historic Anthology 4",
+    "release_date": "2021-03-11",
+    "set_type": "magic_arena",
+    "card_count": 25
+  },
+  {
+    "code": "TSR",
+    "name": "Time Spiral Remastered",
+    "release_date": "2021-03-19",
+    "set_type": "supplemental",
+    "card_count": 411
+  },
+  {
+    "code": "C21",
+    "name": "Commander 2021",
+    "release_date": "2021-04-23",
+    "set_type": "supplemental",
+    "card_count": 409
+  },
+  {
+    "code": "STA",
+    "name": "Strixhaven Mystical Archive",
+    "release_date": "2021-04-23",
+    "set_type": "supplemental",
+    "card_count": 126
+  },
+  {
+    "code": "STX",
+    "name": "Strixhaven: School of Mages",
+    "release_date": "2021-04-23",
+    "set_type": "expansion",
+    "card_count": 382
+  },
+  {
+    "code": "HA5",
+    "name": "Historic Anthology 5",
+    "release_date": "2021-05-27",
+    "set_type": "magic_arena",
+    "card_count": 25
+  },
+  {
+    "code": "H1R",
+    "name": "Modern Horizons 1 Timeshifts",
+    "release_date": "2021-06-11",
+    "set_type": "supplemental",
+    "card_count": 40
+  },
+  {
+    "code": "MH2",
+    "name": "Modern Horizons 2",
+    "release_date": "2021-06-11",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 492
+  },
+  {
+    "code": "PW21",
+    "name": "Wizards Play Network 2021",
+    "release_date": "2021-06-18",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "PLG21",
+    "name": "Love Your LGS 2021",
+    "release_date": "2021-06-22",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "AFC",
+    "name": "Forgotten Realms Commander",
+    "release_date": "2021-07-23",
+    "set_type": "supplemental",
+    "card_count": 331
+  },
+  {
+    "code": "AFR",
+    "name": "Adventures in the Forgotten Realms",
+    "release_date": "2021-07-23",
+    "set_type": "expansion",
+    "card_count": 402
+  },
+  {
+    "code": "J21",
+    "name": "Jumpstart: Historic Horizons",
+    "release_date": "2021-08-12",
+    "set_type": "magic_arena",
+    "card_count": 369
+  },
+  {
+    "code": "MIC",
+    "name": "Midnight Hunt Commander",
+    "release_date": "2021-09-24",
+    "set_type": "supplemental",
+    "card_count": 187
+  },
+  {
+    "code": "MID",
+    "name": "Innistrad: Midnight Hunt",
+    "release_date": "2021-09-24",
+    "set_type": "expansion",
+    "card_count": 391
+  },
+  {
+    "code": "VOC",
+    "name": "Crimson Vow Commander",
+    "release_date": "2021-11-19",
+    "set_type": "supplemental",
+    "card_count": 188
+  },
+  {
+    "code": "VOW",
+    "name": "Innistrad: Crimson Vow",
+    "release_date": "2021-11-19",
+    "set_type": "expansion",
+    "card_count": 412
+  },
+  {
+    "code": "YMID",
+    "name": "Alchemy: Innistrad",
+    "release_date": "2021-12-09",
+    "set_type": "magic_arena",
+    "card_count": 15
+  },
+  {
+    "code": "P22",
+    "name": "Judge Gift Cards 2022",
+    "release_date": "2022-01-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "CC2",
+    "name": "Commander Collection: Black",
+    "release_date": "2022-01-28",
+    "set_type": "supplemental",
+    "card_count": 8
+  },
+  {
+    "code": "NEC",
+    "name": "Neon Dynasty Commander",
+    "release_date": "2022-02-18",
+    "set_type": "supplemental",
+    "card_count": 179
+  },
+  {
+    "code": "NEO",
+    "name": "Kamigawa: Neon Dynasty",
+    "release_date": "2022-02-18",
+    "set_type": "expansion",
+    "card_count": 514
+  },
+  {
+    "code": "PL22",
+    "name": "Year of the Tiger 2022",
+    "release_date": "2022-02-25",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "SLX",
+    "name": "Universes Within",
+    "release_date": "2022-03-03",
+    "set_type": "supplemental",
+    "card_count": 30
+  },
+  {
+    "code": "PW22",
+    "name": "Wizards Play Network 2022",
+    "release_date": "2022-03-05",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "YNEO",
+    "name": "Alchemy: Kamigawa",
+    "release_date": "2022-03-17",
+    "set_type": "magic_arena",
+    "card_count": 6
+  },
+  {
+    "code": "UNF",
+    "name": "Unfinity",
+    "release_date": "2022-04-01",
+    "set_type": "supplemental",
+    "card_count": 101
+  },
+  {
+    "code": "GDY",
+    "name": "Game Day Promos",
+    "release_date": "2022-04-08",
+    "set_type": "promotional",
+    "card_count": 9
+  },
+  {
+    "code": "40K",
+    "name": "Warhammer 40,000 Commander",
+    "release_date": "2022-04-29",
+    "set_type": "supplemental",
+    "card_count": 617
+  },
+  {
+    "code": "NCC",
+    "name": "New Capenna Commander",
+    "release_date": "2022-04-29",
+    "set_type": "supplemental",
+    "card_count": 447
+  },
+  {
+    "code": "SNC",
+    "name": "Streets of New Capenna",
+    "release_date": "2022-04-29",
+    "set_type": "expansion",
+    "card_count": 469
+  },
+  {
+    "code": "CLB",
+    "name": "Commander Legends: Battle for Baldur's Gate",
+    "release_date": "2022-06-10",
+    "set_type": "supplemental",
+    "card_count": 936
+  },
+  {
+    "code": "PLG22",
+    "name": "Love Your LGS 2022",
+    "release_date": "2022-07-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "SCH",
+    "name": "Store Championships",
+    "release_date": "2022-07-09",
+    "set_type": "promotional",
+    "card_count": 56
+  },
+  {
+    "code": "PH21",
+    "name": "2021 Heroes of the Realm",
+    "release_date": "2022-08-01",
+    "set_type": "joke_set",
+    "card_count": 1
+  },
+  {
+    "code": "P30A",
+    "name": "30th Anniversary Play Promos",
+    "release_date": "2022-09-02",
+    "set_type": "promotional",
+    "card_count": 30
+  },
+  {
+    "code": "P30M",
+    "name": "30th Anniversary Misc Promos",
+    "release_date": "2022-09-02",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "DMC",
+    "name": "Dominaria United Commander",
+    "release_date": "2022-09-09",
+    "set_type": "supplemental",
+    "card_count": 240
+  },
+  {
+    "code": "DMU",
+    "name": "Dominaria United",
+    "release_date": "2022-09-09",
+    "set_type": "expansion",
+    "card_count": 436
+  },
+  {
+    "code": "P30H",
+    "name": "30th Anniversary History Promos",
+    "release_date": "2022-09-09",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "PRCQ",
+    "name": "Regional Championship Qualifiers 2022",
+    "release_date": "2022-10-01",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "YDMU",
+    "name": "Alchemy: Dominaria",
+    "release_date": "2022-10-05",
+    "set_type": "magic_arena",
+    "card_count": 14
+  },
+  {
+    "code": "GN3",
+    "name": "Game Night: Free-for-All",
+    "release_date": "2022-10-14",
+    "set_type": "supplemental",
+    "card_count": 135
+  },
+  {
+    "code": "SLC",
+    "name": "Secret Lair Countdown",
+    "release_date": "2022-11-01",
+    "set_type": "promotional",
+    "card_count": 139
+  },
+  {
+    "code": "BOT",
+    "name": "Transformers",
+    "release_date": "2022-11-18",
+    "set_type": "supplemental",
+    "card_count": 29
+  },
+  {
+    "code": "BRC",
+    "name": "The Brothers' War Commander",
+    "release_date": "2022-11-18",
+    "set_type": "supplemental",
+    "card_count": 209
+  },
+  {
+    "code": "BRO",
+    "name": "The Brothers' War",
+    "release_date": "2022-11-18",
+    "set_type": "expansion",
+    "card_count": 387
+  },
+  {
+    "code": "BRR",
+    "name": "The Brothers' War Retro Artifacts",
+    "release_date": "2022-11-18",
+    "set_type": "supplemental",
+    "card_count": 189
+  },
+  {
+    "code": "PEWK",
+    "name": "Eternal Weekend",
+    "release_date": "2022-11-26",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "30A",
+    "name": "30th Anniversary Edition",
+    "release_date": "2022-11-28",
+    "set_type": "promotional",
+    "card_count": 588
+  },
+  {
+    "code": "SCD",
+    "name": "Starter Commander Decks",
+    "release_date": "2022-12-02",
+    "set_type": "supplemental",
+    "card_count": 352
+  },
+  {
+    "code": "P23",
+    "name": "Judge Gift Cards 2023",
+    "release_date": "2023-01-01",
+    "set_type": "promotional",
+    "card_count": 10
+  },
+  {
+    "code": "PW23",
+    "name": "Wizards Play Network 2023",
+    "release_date": "2023-01-01",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "PR23",
+    "name": "Regional Championship Qualifiers 2023",
+    "release_date": "2023-01-07",
+    "set_type": "promotional",
+    "card_count": 3
+  },
+  {
+    "code": "ONC",
+    "name": "Phyrexia: All Will Be One Commander",
+    "release_date": "2023-01-10",
+    "set_type": "supplemental",
+    "card_count": 174
+  },
+  {
+    "code": "ONE",
+    "name": "Phyrexia: All Will Be One",
+    "release_date": "2023-01-10",
+    "set_type": "expansion",
+    "card_count": 479
+  },
+  {
+    "code": "DMR",
+    "name": "Dominaria Remastered",
+    "release_date": "2023-01-13",
+    "set_type": "supplemental",
+    "card_count": 457
+  },
+  {
+    "code": "PL23",
+    "name": "Year of the Rabbit 2023",
+    "release_date": "2023-02-10",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "UNK",
+    "name": "Unknown Event",
+    "release_date": "2023-02-15",
+    "set_type": "joke_set",
+    "card_count": 2
+  },
+  {
+    "code": "SLP",
+    "name": "Secret Lair Promo",
+    "release_date": "2023-02-17",
+    "set_type": "promotional",
+    "card_count": 54
+  },
+  {
+    "code": "SIR",
+    "name": "Shadows over Innistrad Remastered",
+    "release_date": "2023-03-21",
+    "set_type": "magic_arena",
+    "card_count": 294
+  },
+  {
+    "code": "SIS",
+    "name": "Shadows of the Past",
+    "release_date": "2023-03-21",
+    "set_type": "magic_arena",
+    "card_count": 76
+  },
+  {
+    "code": "MOC",
+    "name": "March of the Machine Commander",
+    "release_date": "2023-04-21",
+    "set_type": "supplemental",
+    "card_count": 400
+  },
+  {
+    "code": "MOM",
+    "name": "March of the Machine",
+    "release_date": "2023-04-21",
+    "set_type": "expansion",
+    "card_count": 387
+  },
+  {
+    "code": "MUL",
+    "name": "Multiverse Legends",
+    "release_date": "2023-04-21",
+    "set_type": "supplemental",
+    "card_count": 195
+  },
+  {
+    "code": "MAT",
+    "name": "March of the Machine: The Aftermath",
+    "release_date": "2023-05-12",
+    "set_type": "supplemental_standard_legal",
+    "card_count": 230
+  },
+  {
+    "code": "LTC",
+    "name": "Tales of Middle-earth Commander",
+    "release_date": "2023-06-23",
+    "set_type": "supplemental",
+    "card_count": 558
+  },
+  {
+    "code": "LTR",
+    "name": "The Lord of the Rings: Tales of Middle-earth",
+    "release_date": "2023-06-23",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 834
+  },
+  {
+    "code": "PF23",
+    "name": "MagicFest 2023",
+    "release_date": "2023-07-01",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "CMM",
+    "name": "Commander Masters",
+    "release_date": "2023-08-04",
+    "set_type": "supplemental",
+    "card_count": 1067
+  },
+  {
+    "code": "P30T",
+    "name": "30th Anniversary Celebration Tokyo",
+    "release_date": "2023-09-01",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "WOC",
+    "name": "Wilds of Eldraine Commander",
+    "release_date": "2023-09-08",
+    "set_type": "supplemental",
+    "card_count": 173
+  },
+  {
+    "code": "WOE",
+    "name": "Wilds of Eldraine",
+    "release_date": "2023-09-08",
+    "set_type": "expansion",
+    "card_count": 381
+  },
+  {
+    "code": "WOT",
+    "name": "Wilds of Eldraine: Enchanting Tales",
+    "release_date": "2023-09-08",
+    "set_type": "supplemental",
+    "card_count": 103
+  },
+  {
+    "code": "CALC",
+    "name": "Custom Alchemy",
+    "release_date": "2023-09-24",
+    "set_type": "custom_set",
+    "card_count": 1
+  },
+  {
+    "code": "YWOE",
+    "name": "Alchemy: Wilds of Eldraine",
+    "release_date": "2023-10-10",
+    "set_type": "magic_arena",
+    "card_count": 4
+  },
+  {
+    "code": "WHO",
+    "name": "Doctor Who",
+    "release_date": "2023-10-13",
+    "set_type": "supplemental",
+    "card_count": 1178
+  },
+  {
+    "code": "LCC",
+    "name": "The Lost Caverns of Ixalan Commander",
+    "release_date": "2023-11-17",
+    "set_type": "supplemental",
+    "card_count": 370
+  },
+  {
+    "code": "LCI",
+    "name": "The Lost Caverns of Ixalan",
+    "release_date": "2023-11-17",
+    "set_type": "expansion",
+    "card_count": 415
+  },
+  {
+    "code": "REX",
+    "name": "Jurassic World Collection",
+    "release_date": "2023-11-17",
+    "set_type": "supplemental",
+    "card_count": 51
+  },
+  {
+    "code": "SPG",
+    "name": "Special Guests",
+    "release_date": "2023-11-17",
+    "set_type": "supplemental",
+    "card_count": 175
+  },
+  {
+    "code": "PF24",
+    "name": "MagicFest 2024",
+    "release_date": "2024-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "PW24",
+    "name": "Wizards Play Network 2024",
+    "release_date": "2024-01-01",
+    "set_type": "promotional",
+    "card_count": 18
+  },
+  {
+    "code": "RVR",
+    "name": "Ravnica Remastered",
+    "release_date": "2024-01-12",
+    "set_type": "supplemental",
+    "card_count": 531
+  },
+  {
+    "code": "PL24",
+    "name": "Year of the Dragon 2024",
+    "release_date": "2024-02-08",
+    "set_type": "promotional",
+    "card_count": 6
+  },
+  {
+    "code": "CLU",
+    "name": "Ravnica: Clue Edition",
+    "release_date": "2024-02-09",
+    "set_type": "supplemental",
+    "card_count": 284
+  },
+  {
+    "code": "MKC",
+    "name": "Murders at Karlov Manor Commander",
+    "release_date": "2024-02-09",
+    "set_type": "supplemental",
+    "card_count": 358
+  },
+  {
+    "code": "MKM",
+    "name": "Murders at Karlov Manor",
+    "release_date": "2024-02-09",
+    "set_type": "expansion",
+    "card_count": 450
+  },
+  {
+    "code": "PSS4",
+    "name": "MKM Standard Showdown",
+    "release_date": "2024-02-10",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "YMKM",
+    "name": "Alchemy: Murders at Karlov Manor",
+    "release_date": "2024-03-05",
+    "set_type": "magic_arena",
+    "card_count": 3
+  },
+  {
+    "code": "PIP",
+    "name": "Fallout",
+    "release_date": "2024-03-08",
+    "set_type": "supplemental",
+    "card_count": 1068
+  },
+  {
+    "code": "BIG",
+    "name": "The Big Score",
+    "release_date": "2024-04-19",
+    "set_type": "supplemental_standard_legal",
+    "card_count": 95
+  },
+  {
+    "code": "OTC",
+    "name": "Outlaws of Thunder Junction Commander",
+    "release_date": "2024-04-19",
+    "set_type": "supplemental",
+    "card_count": 342
+  },
+  {
+    "code": "OTJ",
+    "name": "Outlaws of Thunder Junction",
+    "release_date": "2024-04-19",
+    "set_type": "expansion",
+    "card_count": 374
+  },
+  {
+    "code": "OTP",
+    "name": "Breaking News",
+    "release_date": "2024-04-19",
+    "set_type": "supplemental",
+    "card_count": 80
+  },
+  {
+    "code": "ATC",
+    "name": "Arena Tutorial Cards",
+    "release_date": "2024-05-18",
+    "set_type": "custom_set",
+    "card_count": 5
+  },
+  {
+    "code": "H2R",
+    "name": "Modern Horizons 2 Timeshifts",
+    "release_date": "2024-06-07",
+    "set_type": "supplemental",
+    "card_count": 16
+  },
+  {
+    "code": "M3C",
+    "name": "Modern Horizons 3 Commander",
+    "release_date": "2024-06-07",
+    "set_type": "supplemental",
+    "card_count": 396
+  },
+  {
+    "code": "MH3",
+    "name": "Modern Horizons 3",
+    "release_date": "2024-06-07",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 524
+  },
+  {
+    "code": "ACR",
+    "name": "Assassin's Creed",
+    "release_date": "2024-07-05",
+    "set_type": "supplemental_modern_legal",
+    "card_count": 309
+  },
+  {
+    "code": "BLB",
+    "name": "Bloomburrow",
+    "release_date": "2024-08-02",
+    "set_type": "expansion",
+    "card_count": 398
+  },
+  {
+    "code": "BLC",
+    "name": "Bloomburrow Commander",
+    "release_date": "2024-08-02",
+    "set_type": "supplemental",
+    "card_count": 354
+  },
+  {
+    "code": "MB2",
+    "name": "Mystery Booster 2",
+    "release_date": "2024-08-02",
+    "set_type": "remix",
+    "card_count": 270
+  },
+  {
+    "code": "PCBB",
+    "name": "Cowboy Bebop",
+    "release_date": "2024-08-02",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PLG24",
+    "name": "Love Your LGS 2024",
+    "release_date": "2024-08-06",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "DSC",
+    "name": "Duskmourn: House of Horror Commander",
+    "release_date": "2024-09-27",
+    "set_type": "supplemental",
+    "card_count": 332
+  },
+  {
+    "code": "DSK",
+    "name": "Duskmourn: House of Horror",
+    "release_date": "2024-09-27",
+    "set_type": "expansion",
+    "card_count": 417
+  },
+  {
+    "code": "FDC",
+    "name": "Foundations Commander",
+    "release_date": "2024-11-15",
+    "set_type": "supplemental",
+    "card_count": 319
+  },
+  {
+    "code": "FDN",
+    "name": "Foundations",
+    "release_date": "2024-11-15",
+    "set_type": "expansion",
+    "card_count": 771
+  },
+  {
+    "code": "J25",
+    "name": "Foundations Jumpstart",
+    "release_date": "2024-11-15",
+    "set_type": "supplemental",
+    "card_count": 779
+  },
+  {
+    "code": "PIO",
+    "name": "Pioneer Masters",
+    "release_date": "2024-12-10",
+    "set_type": "magic_arena",
+    "card_count": 398
+  },
+  {
+    "code": "PW25",
+    "name": "Wizards Play Network 2025",
+    "release_date": "2025-01-01",
+    "set_type": "promotional",
+    "card_count": 17
+  },
+  {
+    "code": "PSPL",
+    "name": "Spotlight Series",
+    "release_date": "2025-01-03",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "DRC",
+    "name": "Aetherdrift Commander",
+    "release_date": "2025-01-21",
+    "set_type": "supplemental",
+    "card_count": 184
+  },
+  {
+    "code": "INR",
+    "name": "Innistrad Remastered",
+    "release_date": "2025-01-24",
+    "set_type": "supplemental",
+    "card_count": 495
+  },
+  {
+    "code": "PF25",
+    "name": "MagicFest 2025",
+    "release_date": "2025-02-03",
+    "set_type": "promotional",
+    "card_count": 16
+  },
+  {
+    "code": "PJSC",
+    "name": "Japan Standard Cup",
+    "release_date": "2025-02-09",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "DFT",
+    "name": "Aetherdrift",
+    "release_date": "2025-02-14",
+    "set_type": "expansion",
+    "card_count": 553
+  },
+  {
+    "code": "PL25",
+    "name": "Year of the Snake 2025",
+    "release_date": "2025-02-14",
+    "set_type": "promotional",
+    "card_count": 5
+  },
+  {
+    "code": "PLG25",
+    "name": "Love Your LGS 2025",
+    "release_date": "2025-03-26",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "TDC",
+    "name": "Tarkir: Dragonstorm Commander",
+    "release_date": "2025-04-11",
+    "set_type": "supplemental",
+    "card_count": 413
+  },
+  {
+    "code": "TDM",
+    "name": "Tarkir: Dragonstorm",
+    "release_date": "2025-04-11",
+    "set_type": "expansion",
+    "card_count": 432
+  },
+  {
+    "code": "FCA",
+    "name": "Final Fantasy: Through the Ages",
+    "release_date": "2025-06-13",
+    "set_type": "supplemental",
+    "card_count": 64
+  },
+  {
+    "code": "FIC",
+    "name": "Final Fantasy Commander",
+    "release_date": "2025-06-13",
+    "set_type": "supplemental",
+    "card_count": 486
+  },
+  {
+    "code": "FIN",
+    "name": "Final Fantasy",
+    "release_date": "2025-06-13",
+    "set_type": "expansion",
+    "card_count": 594
+  },
+  {
+    "code": "PSS5",
+    "name": "FIN Standard Showdown",
+    "release_date": "2025-06-13",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "RFIN",
+    "name": "Final Fantasy Regional Promos",
+    "release_date": "2025-06-13",
+    "set_type": "promotional",
+    "card_count": 2
+  },
+  {
+    "code": "EOC",
+    "name": "Edge of Eternities Commander",
+    "release_date": "2025-08-01",
+    "set_type": "supplemental",
+    "card_count": 191
+  },
+  {
+    "code": "EOE",
+    "name": "Edge of Eternities",
+    "release_date": "2025-08-01",
+    "set_type": "expansion",
+    "card_count": 399
+  },
+  {
+    "code": "EOS",
+    "name": "Edge of Eternities: Stellar Sights",
+    "release_date": "2025-08-01",
+    "set_type": "supplemental",
+    "card_count": 180
+  },
+  {
+    "code": "YEOE",
+    "name": "Alchemy: Edge of Eternities",
+    "release_date": "2025-08-19",
+    "set_type": "magic_arena",
+    "card_count": 12
+  },
+  {
+    "code": "MAR",
+    "name": "Marvel Universe",
+    "release_date": "2025-09-26",
+    "set_type": "supplemental",
+    "card_count": 100
+  },
+  {
+    "code": "SPE",
+    "name": "Marvel's Spider-Man Eternal",
+    "release_date": "2025-09-26",
+    "set_type": "supplemental",
+    "card_count": 26
+  },
+  {
+    "code": "SPM",
+    "name": "Marvel's Spider-Man",
+    "release_date": "2025-09-26",
+    "set_type": "expansion",
+    "card_count": 286
+  },
+  {
+    "code": "LMAR",
+    "name": "Marvel Legends Series Inserts",
+    "release_date": "2025-09-30",
+    "set_type": "promotional",
+    "card_count": 8
+  },
+  {
+    "code": "TLA",
+    "name": "Avatar: The Last Airbender",
+    "release_date": "2025-11-21",
+    "set_type": "expansion",
+    "card_count": 392
+  },
+  {
+    "code": "TLE",
+    "name": "Avatar: The Last Airbender Eternal",
+    "release_date": "2025-11-21",
+    "set_type": "supplemental",
+    "card_count": 317
+  },
+  {
+    "code": "PF26",
+    "name": "MagicFest 2026",
+    "release_date": "2026-01-01",
+    "set_type": "promotional",
+    "card_count": 11
+  },
+  {
+    "code": "PW26",
+    "name": "Wizards Play Network 2026",
+    "release_date": "2026-01-01",
+    "set_type": "promotional",
+    "card_count": 20
+  },
+  {
+    "code": "ECC",
+    "name": "Lorwyn Eclipsed Commander",
+    "release_date": "2026-01-23",
+    "set_type": "supplemental",
+    "card_count": 176
+  },
+  {
+    "code": "ECL",
+    "name": "Lorwyn Eclipsed",
+    "release_date": "2026-01-23",
+    "set_type": "expansion",
+    "card_count": 413
+  },
+  {
+    "code": "PL26",
+    "name": "Year of the Horse 2026",
+    "release_date": "2026-02-17",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "PZA",
+    "name": "Teenage Mutant Ninja Turtles Source Material",
+    "release_date": "2026-03-06",
+    "set_type": "supplemental",
+    "card_count": 20
+  },
+  {
+    "code": "TMC",
+    "name": "Teenage Mutant Ninja Turtles Eternal",
+    "release_date": "2026-03-06",
+    "set_type": "supplemental",
+    "card_count": 132
+  },
+  {
+    "code": "TMT",
+    "name": "Teenage Mutant Ninja Turtles",
+    "release_date": "2026-03-06",
+    "set_type": "expansion",
+    "card_count": 320
+  },
+  {
+    "code": "SOA",
+    "name": "Secrets of Strixhaven Mystical Archive",
+    "release_date": "2026-04-24",
+    "set_type": "supplemental",
+    "card_count": 195
+  },
+  {
+    "code": "SOC",
+    "name": "Secrets of Strixhaven Commander",
+    "release_date": "2026-04-24",
+    "set_type": "supplemental",
+    "card_count": 426
+  },
+  {
+    "code": "SOS",
+    "name": "Secrets of Strixhaven",
+    "release_date": "2026-04-24",
+    "set_type": "expansion",
+    "card_count": 368
+  },
+  {
+    "code": "YSOS",
+    "name": "Alchemy: Secrets of Strixhaven",
+    "release_date": "2026-05-19",
+    "set_type": "magic_arena",
+    "card_count": 6
+  },
+  {
+    "code": "MSC",
+    "name": "Marvel Super Heroes Commander",
+    "release_date": "2026-06-26",
+    "set_type": "supplemental",
+    "card_count": 829
+  },
+  {
+    "code": "MSH",
+    "name": "Marvel Super Heroes",
+    "release_date": "2026-06-26",
+    "set_type": "expansion",
+    "card_count": 452
+  },
+  {
+    "code": "HOB",
+    "name": "The Hobbit",
+    "release_date": "2026-08-14",
+    "set_type": "expansion",
+    "card_count": 307
+  },
+  {
+    "code": "HOC",
+    "name": "The Hobbit Eternal",
+    "release_date": "2026-08-14",
+    "set_type": "supplemental",
+    "card_count": 158
+  },
+  {
+    "code": "SLZ",
+    "name": "The Zeta Set",
+    "release_date": "2026-09-02",
+    "set_type": "promotional",
+    "card_count": 364
+  },
+  {
+    "code": "FRA",
+    "name": "Reality Fracture",
+    "release_date": "2026-10-02",
+    "set_type": "expansion",
+    "card_count": 452
+  },
+  {
+    "code": "FRC",
+    "name": "Reality Fracture Commander",
+    "release_date": "2026-10-02",
+    "set_type": "supplemental",
+    "card_count": 103
+  },
+  {
+    "code": "MBC",
+    "name": "Mystery Booster Commander Edition",
+    "release_date": "2026-11-09",
+    "set_type": "supplemental",
+    "card_count": 55
+  },
+  {
+    "code": "SDS",
+    "name": "Stardates",
+    "release_date": "2026-11-13",
+    "set_type": "supplemental",
+    "card_count": 30
+  },
+  {
+    "code": "TRC",
+    "name": "Star Trek Commander",
+    "release_date": "2026-11-13",
+    "set_type": "supplemental",
+    "card_count": 485
+  },
+  {
+    "code": "TRK",
+    "name": "Star Trek",
+    "release_date": "2026-11-13",
+    "set_type": "expansion",
+    "card_count": 456
+  },
+  {
+    "code": "PF27",
+    "name": "MagicFest 2027",
+    "release_date": "2027-01-01",
+    "set_type": "promotional",
+    "card_count": 1
+  },
+  {
+    "code": "PW27",
+    "name": "Wizards Play Network 2027",
+    "release_date": "2027-01-01",
+    "set_type": "promotional",
+    "card_count": 4
+  },
+  {
+    "code": "NAC",
+    "name": "Nauctis: The Sunken Realm Commander",
+    "release_date": "2027-02-05",
+    "set_type": "supplemental",
+    "card_count": 2
+  },
+  {
+    "code": "NAU",
+    "name": "Nauctis: The Sunken Realm",
+    "release_date": "2027-02-05",
+    "set_type": "expansion",
+    "card_count": 21
+  },
+  {
+    "code": "MDC",
+    "name": "Darkhold Destiny Commander",
+    "release_date": "2027-04-09",
+    "set_type": "supplemental",
+    "card_count": 1
+  },
+  {
+    "code": "MDD",
+    "name": "Marvel: Darkhold Destiny",
+    "release_date": "2027-04-09",
+    "set_type": "expansion",
+    "card_count": 12
+  }
+]

@@ -1,0 +1,11 @@
+[package]
+name = "mage-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mage-core.workspace = true
+mage-dsl.workspace = true
+serde.workspace = true
+serde_json.workspace = true

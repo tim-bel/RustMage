@@ -1,0 +1,865 @@
+# Curated playable vertical-slice set for XMage Rust (`mage-dsl` + `mage-core`).
+# Covers 38 iconic MTG cards across all 5 colors, artifacts, lands, creatures,
+# burn, pump, counterspell, removal, draw, enchantments, modal spells, and Rhai scripts.
+
+curated = true
+set_code = "CORE"
+set_name = "XMage Rust Core Vertical Slice"
+
+# --- BASIC LANDS (5) ---
+
+[[cards]]
+id = "plains"
+name = "Plains"
+set_code = "CORE"
+collector_number = "1"
+rarity = "land"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = ["W"]
+supertypes = ["Basic"]
+card_types = ["Land"]
+subtypes = ["Plains"]
+rules_text = "({T}: Add {W}.)"
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{W}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "island"
+name = "Island"
+set_code = "CORE"
+collector_number = "2"
+rarity = "land"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = ["U"]
+supertypes = ["Basic"]
+card_types = ["Land"]
+subtypes = ["Island"]
+rules_text = "({T}: Add {U}.)"
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{U}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "swamp"
+name = "Swamp"
+set_code = "CORE"
+collector_number = "3"
+rarity = "land"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = ["B"]
+supertypes = ["Basic"]
+card_types = ["Land"]
+subtypes = ["Swamp"]
+rules_text = "({T}: Add {B}.)"
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{B}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "mountain"
+name = "Mountain"
+set_code = "CORE"
+collector_number = "4"
+rarity = "land"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = ["R"]
+supertypes = ["Basic"]
+card_types = ["Land"]
+subtypes = ["Mountain"]
+rules_text = "({T}: Add {R}.)"
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{R}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "forest"
+name = "Forest"
+set_code = "CORE"
+collector_number = "5"
+rarity = "land"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = ["G"]
+supertypes = ["Basic"]
+card_types = ["Land"]
+subtypes = ["Forest"]
+rules_text = "({T}: Add {G}.)"
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{G}"
+costs = [{ kind = "tap" }]
+
+# --- UTILITY LANDS (2) ---
+
+[[cards]]
+id = "command_tower"
+name = "Command Tower"
+set_code = "CORE"
+collector_number = "6"
+rarity = "common"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = []
+card_types = ["Land"]
+rules_text = "{T}: Add one mana of any color in your commander's color identity."
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{ANY}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "evolving_wilds"
+name = "Evolving Wilds"
+set_code = "CORE"
+collector_number = "7"
+rarity = "common"
+mana_cost = ""
+cmc = 0
+colors = []
+color_identity = []
+card_types = ["Land"]
+rules_text = "{T}, Sacrifice Evolving Wilds: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle."
+tier = 2
+
+[[cards.abilities]]
+kind = "activated"
+costs = [{ kind = "tap" }, { kind = "sacrifice_self" }]
+effects = [{ kind = "search_library", filter = "basic_land", destination = "battlefield", tapped = true }]
+
+# --- WHITE CREATURES & SPELLS (7) ---
+
+[[cards]]
+id = "savannah_lions"
+name = "Savannah Lions"
+set_code = "CORE"
+collector_number = "8"
+rarity = "rare"
+mana_cost = "{W}"
+cmc = 1
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Creature"]
+subtypes = ["Cat"]
+power = "2"
+toughness = "1"
+rules_text = ""
+tier = 1
+
+[[cards]]
+id = "serra_angel"
+name = "Serra Angel"
+set_code = "CORE"
+collector_number = "9"
+rarity = "uncommon"
+mana_cost = "{3}{W}{W}"
+cmc = 5
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Creature"]
+subtypes = ["Angel"]
+power = "4"
+toughness = "4"
+keywords = ["Flying", "Vigilance"]
+rules_text = "Flying, vigilance"
+tier = 1
+
+[[cards]]
+id = "baneslayer_angel"
+name = "Baneslayer Angel"
+set_code = "CORE"
+collector_number = "10"
+rarity = "mythic"
+mana_cost = "{3}{W}{W}"
+cmc = 5
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Creature"]
+subtypes = ["Angel"]
+power = "5"
+toughness = "5"
+keywords = ["Flying", "First Strike", "Lifelink"]
+rules_text = "Flying, first strike, lifelink, protection from Demons and from Dragons"
+tier = 1
+
+[[cards]]
+id = "swords_to_plowshares"
+name = "Swords to Plowshares"
+set_code = "CORE"
+collector_number = "11"
+rarity = "uncommon"
+mana_cost = "{W}"
+cmc = 1
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Instant"]
+rules_text = "Exile target creature. Its controller gains life equal to its power."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["creature"]
+effects = [{ kind = "exile", target = "creature" }]
+
+[[cards]]
+id = "disenchant"
+name = "Disenchant"
+set_code = "CORE"
+collector_number = "12"
+rarity = "common"
+mana_cost = "{1}{W}"
+cmc = 2
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Instant"]
+rules_text = "Destroy target artifact or enchantment."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["artifact_or_enchantment"]
+effects = [{ kind = "destroy", target = "artifact_or_enchantment", no_regenerate = false }]
+
+[[cards]]
+id = "wrath_of_god"
+name = "Wrath of God"
+set_code = "CORE"
+collector_number = "13"
+rarity = "rare"
+mana_cost = "{2}{W}{W}"
+cmc = 4
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Sorcery"]
+rules_text = "Destroy all creatures. They can't be regenerated."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [{ kind = "destroy_all", filter = "creatures" }]
+
+[[cards]]
+id = "pacifism"
+name = "Pacifism"
+set_code = "CORE"
+collector_number = "14"
+rarity = "common"
+mana_cost = "{1}{W}"
+cmc = 2
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Enchantment"]
+subtypes = ["Aura"]
+keywords = ["Enchant"]
+rules_text = "Enchant creature\nEnchanted creature can't attack or block."
+tier = 2
+
+[[cards.abilities]]
+kind = "static"
+description = "Enchanted creature can't attack or block."
+effects = [{ kind = "cant_attack_or_block", target = "attached_permanent" }]
+
+[[cards]]
+id = "glorious_anthem"
+name = "Glorious Anthem"
+set_code = "CORE"
+collector_number = "15"
+rarity = "rare"
+mana_cost = "{1}{W}{W}"
+cmc = 3
+colors = ["W"]
+color_identity = ["W"]
+card_types = ["Enchantment"]
+rules_text = "Creatures you control get +1/+1."
+tier = 2
+
+[[cards.abilities]]
+kind = "static"
+description = "Creatures you control get +1/+1."
+effects = [{ kind = "boost", power = 1, toughness = 1, duration = "while_on_battlefield", target = "controlled_creature" }]
+
+# --- BLUE CREATURES & SPELLS (7) ---
+
+[[cards]]
+id = "air_elemental"
+name = "Air Elemental"
+set_code = "CORE"
+collector_number = "16"
+rarity = "uncommon"
+mana_cost = "{3}{U}{U}"
+cmc = 5
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Creature"]
+subtypes = ["Elemental"]
+power = "4"
+toughness = "4"
+keywords = ["Flying"]
+rules_text = "Flying"
+tier = 1
+
+[[cards]]
+id = "mulldrifter"
+name = "Mulldrifter"
+set_code = "CORE"
+collector_number = "17"
+rarity = "common"
+mana_cost = "{4}{U}"
+cmc = 5
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Creature"]
+subtypes = ["Elemental"]
+power = "2"
+toughness = "2"
+keywords = ["Flying"]
+rules_text = "Flying\nWhen Mulldrifter enters the battlefield, draw two cards."
+tier = 2
+
+[[cards.abilities]]
+kind = "triggered"
+trigger = "enters_battlefield"
+effects = [{ kind = "draw_cards", count = 2, target = "controller" }]
+
+[[cards]]
+id = "counterspell"
+name = "Counterspell"
+set_code = "CORE"
+collector_number = "18"
+rarity = "uncommon"
+mana_cost = "{U}{U}"
+cmc = 2
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Instant"]
+rules_text = "Counter target spell."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["spell"]
+effects = [{ kind = "counter_spell", target = "spell" }]
+
+[[cards]]
+id = "unsummon"
+name = "Unsummon"
+set_code = "CORE"
+collector_number = "19"
+rarity = "common"
+mana_cost = "{U}"
+cmc = 1
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Instant"]
+rules_text = "Return target creature to its owner's hand."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["creature"]
+effects = [{ kind = "return_to_hand", target = "creature" }]
+
+[[cards]]
+id = "divination"
+name = "Divination"
+set_code = "CORE"
+collector_number = "20"
+rarity = "common"
+mana_cost = "{2}{U}"
+cmc = 3
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Sorcery"]
+rules_text = "Draw two cards."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [{ kind = "draw_cards", count = 2, target = "controller" }]
+
+[[cards]]
+id = "opt"
+name = "Opt"
+set_code = "CORE"
+collector_number = "21"
+rarity = "common"
+mana_cost = "{U}"
+cmc = 1
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Instant"]
+rules_text = "Scry 1. Draw a card."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [
+    { kind = "scry", count = 1 },
+    { kind = "draw_cards", count = 1, target = "controller" }
+]
+
+[[cards]]
+id = "cryptic_command"
+name = "Cryptic Command"
+set_code = "CORE"
+collector_number = "22"
+rarity = "rare"
+mana_cost = "{1}{U}{U}{U}"
+cmc = 4
+colors = ["U"]
+color_identity = ["U"]
+card_types = ["Instant"]
+rules_text = "Choose two — Counter target spell; or return target permanent to its owner's hand; or tap all creatures your opponents control; or draw a card."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+min_modes = 2
+max_modes = 2
+
+[[cards.abilities.modes]]
+description = "Counter target spell."
+targets = ["spell"]
+effects = [{ kind = "counter_spell", target = "spell" }]
+
+[[cards.abilities.modes]]
+description = "Return target permanent to its owner's hand."
+targets = ["permanent"]
+effects = [{ kind = "return_to_hand", target = "permanent" }]
+
+[[cards.abilities.modes]]
+description = "Tap target creature."
+targets = ["opponents_creature"]
+effects = [{ kind = "tap", target = "opponents_creature" }]
+
+[[cards.abilities.modes]]
+description = "Draw a card."
+effects = [{ kind = "draw_cards", count = 1, target = "controller" }]
+
+# --- BLACK CREATURES & SPELLS (5) ---
+
+[[cards]]
+id = "vampire_nighthawk"
+name = "Vampire Nighthawk"
+set_code = "CORE"
+collector_number = "23"
+rarity = "uncommon"
+mana_cost = "{1}{B}{B}"
+cmc = 3
+colors = ["B"]
+color_identity = ["B"]
+card_types = ["Creature"]
+subtypes = ["Vampire", "Shaman"]
+power = "2"
+toughness = "3"
+keywords = ["Flying", "Deathtouch", "Lifelink"]
+rules_text = "Flying, deathtouch, lifelink"
+tier = 1
+
+[[cards]]
+id = "doom_blade"
+name = "Doom Blade"
+set_code = "CORE"
+collector_number = "24"
+rarity = "uncommon"
+mana_cost = "{1}{B}"
+cmc = 2
+colors = ["B"]
+color_identity = ["B"]
+card_types = ["Instant"]
+rules_text = "Destroy target nonblack creature."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["creature"]
+effects = [{ kind = "destroy", target = "creature", no_regenerate = false }]
+
+[[cards]]
+id = "dark_ritual"
+name = "Dark Ritual"
+set_code = "CORE"
+collector_number = "25"
+rarity = "common"
+mana_cost = "{B}"
+cmc = 1
+colors = ["B"]
+color_identity = ["B"]
+card_types = ["Instant"]
+rules_text = "Add {B}{B}{B}."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [{ kind = "add_mana", mana = "{B}{B}{B}" }]
+
+[[cards]]
+id = "nights_whisper"
+name = "Night's Whisper"
+set_code = "CORE"
+collector_number = "26"
+rarity = "common"
+mana_cost = "{1}{B}"
+cmc = 2
+colors = ["B"]
+color_identity = ["B"]
+card_types = ["Sorcery"]
+rules_text = "You draw two cards and you lose 2 life."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [
+    { kind = "draw_cards", count = 2, target = "controller" },
+    { kind = "lose_life", amount = 2, target = "controller" }
+]
+
+[cards.scripts]
+on_resolve = """
+ctx.draw_cards(ctx.controller, 2);
+ctx.lose_life(ctx.controller, 2);
+"""
+
+[[cards]]
+id = "duress"
+name = "Duress"
+set_code = "CORE"
+collector_number = "27"
+rarity = "common"
+mana_cost = "{B}"
+cmc = 1
+colors = ["B"]
+color_identity = ["B"]
+card_types = ["Sorcery"]
+rules_text = "Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["opponent"]
+effects = [{ kind = "discard_cards", count = 1, target = "opponent" }]
+
+# --- RED CREATURES & SPELLS (6) ---
+
+[[cards]]
+id = "goblin_guide"
+name = "Goblin Guide"
+set_code = "CORE"
+collector_number = "28"
+rarity = "rare"
+mana_cost = "{R}"
+cmc = 1
+colors = ["R"]
+color_identity = ["R"]
+card_types = ["Creature"]
+subtypes = ["Goblin", "Scout"]
+power = "2"
+toughness = "2"
+keywords = ["Haste"]
+rules_text = "Haste"
+tier = 1
+
+[[cards]]
+id = "prodigal_pyromancer"
+name = "Prodigal Pyromancer"
+set_code = "CORE"
+collector_number = "29"
+rarity = "uncommon"
+mana_cost = "{2}{R}"
+cmc = 3
+colors = ["R"]
+color_identity = ["R"]
+card_types = ["Creature"]
+subtypes = ["Human", "Wizard"]
+power = "1"
+toughness = "1"
+rules_text = "{T}: Prodigal Pyromancer deals 1 damage to any target."
+tier = 2
+
+[[cards.abilities]]
+kind = "activated"
+costs = [{ kind = "tap" }]
+targets = ["any_target"]
+effects = [{ kind = "damage", amount = 1, target = "any_target" }]
+
+[[cards]]
+id = "shivan_dragon"
+name = "Shivan Dragon"
+set_code = "CORE"
+collector_number = "30"
+rarity = "rare"
+mana_cost = "{4}{R}{R}"
+cmc = 6
+colors = ["R"]
+color_identity = ["R"]
+card_types = ["Creature"]
+subtypes = ["Dragon"]
+power = "5"
+toughness = "5"
+keywords = ["Flying"]
+rules_text = "Flying\n{R}: Shivan Dragon gets +1/+0 until end of turn."
+tier = 2
+
+[[cards.abilities]]
+kind = "activated"
+costs = [{ kind = "mana", cost = "{R}" }]
+effects = [{ kind = "boost", power = 1, toughness = 0, duration = "end_of_turn", target = "self_source" }]
+
+[[cards]]
+id = "lightning_bolt"
+name = "Lightning Bolt"
+set_code = "CORE"
+collector_number = "31"
+rarity = "common"
+mana_cost = "{R}"
+cmc = 1
+colors = ["R"]
+color_identity = ["R"]
+card_types = ["Instant"]
+rules_text = "Lightning Bolt deals 3 damage to any target."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["any_target"]
+effects = [{ kind = "damage", amount = 3, target = "any_target" }]
+
+[[cards]]
+id = "shock"
+name = "Shock"
+set_code = "CORE"
+collector_number = "32"
+rarity = "common"
+mana_cost = "{R}"
+cmc = 1
+colors = ["R"]
+color_identity = ["R"]
+card_types = ["Instant"]
+rules_text = "Shock deals 2 damage to any target."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["any_target"]
+effects = [{ kind = "damage", amount = 2, target = "any_target" }]
+
+[[cards]]
+id = "fireball"
+name = "Fireball"
+set_code = "CORE"
+collector_number = "33"
+rarity = "uncommon"
+mana_cost = "{X}{R}"
+cmc = 1
+colors = ["R"]
+color_identity = ["R"]
+card_types = ["Sorcery"]
+rules_text = "Fireball deals X damage divided evenly, rounded down, among any number of targets."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["any_target"]
+effects = [{ kind = "damage", amount = "X", target = "any_target" }]
+
+[cards.scripts]
+on_resolve = """
+let n = ctx.target_count();
+if n > 0 {
+    let per = ctx.x_value / n;
+    if per > 0 {
+        for i in 0..n {
+            ctx.deal_damage(ctx.target_at(i), per);
+        }
+    }
+}
+"""
+
+# --- GREEN CREATURES & SPELLS (5) ---
+
+[[cards]]
+id = "llanowar_elves"
+name = "Llanowar Elves"
+set_code = "CORE"
+collector_number = "34"
+rarity = "common"
+mana_cost = "{G}"
+cmc = 1
+colors = ["G"]
+color_identity = ["G"]
+card_types = ["Creature"]
+subtypes = ["Elf", "Druid"]
+power = "1"
+toughness = "1"
+rules_text = "{T}: Add {G}."
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{G}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "grizzly_bears"
+name = "Grizzly Bears"
+set_code = "CORE"
+collector_number = "35"
+rarity = "common"
+mana_cost = "{1}{G}"
+cmc = 2
+colors = ["G"]
+color_identity = ["G"]
+card_types = ["Creature"]
+subtypes = ["Bear"]
+power = "2"
+toughness = "2"
+rules_text = ""
+tier = 1
+
+[[cards]]
+id = "elvish_visionary"
+name = "Elvish Visionary"
+set_code = "CORE"
+collector_number = "36"
+rarity = "common"
+mana_cost = "{1}{G}"
+cmc = 2
+colors = ["G"]
+color_identity = ["G"]
+card_types = ["Creature"]
+subtypes = ["Elf", "Shaman"]
+power = "1"
+toughness = "1"
+rules_text = "When Elvish Visionary enters the battlefield, draw a card."
+tier = 2
+
+[[cards.abilities]]
+kind = "triggered"
+trigger = "enters_battlefield"
+effects = [{ kind = "draw_cards", count = 1, target = "controller" }]
+
+[[cards]]
+id = "giant_growth"
+name = "Giant Growth"
+set_code = "CORE"
+collector_number = "37"
+rarity = "common"
+mana_cost = "{G}"
+cmc = 1
+colors = ["G"]
+color_identity = ["G"]
+card_types = ["Instant"]
+rules_text = "Target creature gets +3/+3 until end of turn."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+targets = ["creature"]
+effects = [{ kind = "boost", power = 3, toughness = 3, duration = "end_of_turn", target = "creature" }]
+
+[[cards]]
+id = "rampant_growth"
+name = "Rampant Growth"
+set_code = "CORE"
+collector_number = "38"
+rarity = "common"
+mana_cost = "{1}{G}"
+cmc = 2
+colors = ["G"]
+color_identity = ["G"]
+card_types = ["Sorcery"]
+rules_text = "Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [{ kind = "search_library", filter = "basic_land", destination = "battlefield", tapped = true }]
+
+[[cards]]
+id = "fog"
+name = "Fog"
+set_code = "CORE"
+collector_number = "39"
+rarity = "common"
+mana_cost = "{G}"
+cmc = 1
+colors = ["G"]
+color_identity = ["G"]
+card_types = ["Instant"]
+rules_text = "Prevent all combat damage that would be dealt this turn."
+tier = 2
+
+[[cards.abilities]]
+kind = "spell"
+effects = [{ kind = "prevent_combat_damage", duration = "end_of_turn" }]
+
+# --- ARTIFACTS (2) ---
+
+[[cards]]
+id = "sol_ring"
+name = "Sol Ring"
+set_code = "CORE"
+collector_number = "40"
+rarity = "uncommon"
+mana_cost = "{1}"
+cmc = 1
+colors = []
+color_identity = []
+card_types = ["Artifact"]
+rules_text = "{T}: Add {C}{C}."
+tier = 1
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{C}{C}"
+costs = [{ kind = "tap" }]
+
+[[cards]]
+id = "mind_stone"
+name = "Mind Stone"
+set_code = "CORE"
+collector_number = "41"
+rarity = "uncommon"
+mana_cost = "{2}"
+cmc = 2
+colors = []
+color_identity = []
+card_types = ["Artifact"]
+rules_text = "{T}: Add {C}.\n{1}, {T}, Sacrifice Mind Stone: Draw a card."
+tier = 2
+
+[[cards.abilities]]
+kind = "mana"
+produces = "{C}"
+costs = [{ kind = "tap" }]
+
+[[cards.abilities]]
+kind = "activated"
+costs = [{ kind = "mana", cost = "{1}" }, { kind = "tap" }, { kind = "sacrifice_self" }]
+effects = [{ kind = "draw_cards", count = 1, target = "controller" }]

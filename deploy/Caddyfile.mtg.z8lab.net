@@ -1,0 +1,42 @@
+# Ready-to-paste Caddy reverse proxy configuration for mtg.z8lab.net
+#
+# Paste this block into your host Caddyfile (e.g. /etc/caddy/Caddyfile) and reload:
+#   sudo systemctl reload caddy
+#   # or: caddy reload --config /etc/caddy/Caddyfile
+#
+# Caddy automatically provisions HTTPS certificates via Let's Encrypt and
+# transparently proxies WebSocket (wss://) upgrades on both /ws and /bridge/ws.
+
+mtg.z8lab.net {
+	encode zstd gzip
+
+	# Official XMage Java Bridge (wss://mtg.z8lab.net/bridge/ws, /bridge/api/health)
+	# handle_path strips the /bridge prefix before forwarding to 127.0.0.1:2061
+	handle_path /bridge/* {
+		reverse_proxy 127.0.0.1:2061
+	}
+
+	# XMage Rust Server (React SPA, /api/*, /api/cards/image, wss://mtg.z8lab.net/ws)
+	handle {
+		reverse_proxy 127.0.0.1:2060
+	}
+}
+
+# =============================================================================
+# Alternative: Caddy running INSIDE Docker on a shared external Docker network
+# =============================================================================
+# If your Caddy instance runs in its own container attached to the same Docker
+# network as this stack (e.g. `xmage-net` or an external proxy network), proxy
+# directly to the Compose service names instead of 127.0.0.1:
+#
+# mtg.z8lab.net {
+# 	encode zstd gzip
+#
+# 	handle_path /bridge/* {
+# 		reverse_proxy xmage-bridge:2061
+# 	}
+#
+# 	handle {
+# 		reverse_proxy xmage-server:2060
+# 	}
+# }

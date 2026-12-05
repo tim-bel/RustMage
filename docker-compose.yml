@@ -1,0 +1,50 @@
+services:
+  xmage-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: xmage-server
+    restart: unless-stopped
+    ports:
+      - "${MAGE_HOST_PORT:-2060}:2060"
+    environment:
+      MAGE_BIND: "0.0.0.0"
+      MAGE_PORT: "2060"
+      MAGE_DATA_DIR: "/app/data/sets"
+      MAGE_IMAGE_CACHE_DIR: "/app/data/images"
+      MAGE_STATIC_DIR: "/app/client/dist"
+      RUST_LOG: "${RUST_LOG:-info}"
+    volumes:
+      - ./data/images:/app/data/images
+    networks:
+      - xmage-net
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:2060/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  xmage-bridge:
+    build:
+      context: .
+      dockerfile: bridge/Dockerfile
+    container_name: xmage-bridge
+    restart: unless-stopped
+    ports:
+      - "${MAGE_BRIDGE_HOST_PORT:-2061}:2061"
+    environment:
+      MAGE_BRIDGE_BIND: "0.0.0.0"
+      MAGE_BRIDGE_PORT: "2061"
+    networks:
+      - xmage-net
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:2061/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+networks:
+  xmage-net:
+    driver: bridge

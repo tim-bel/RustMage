@@ -1,0 +1,57 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mage-core",
+    "crates/mage-dsl",
+    "crates/mage-protocol",
+    "crates/mage-server",
+    "crates/mage-ai",
+    "crates/mage-migrator",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+# Internal workspace crates
+mage-core = { path = "crates/mage-core" }
+mage-dsl = { path = "crates/mage-dsl" }
+mage-protocol = { path = "crates/mage-protocol" }
+mage-ai = { path = "crates/mage-ai" }
+
+# Serialization & formats
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+# Core data structures & errors
+slotmap = { version = "1", features = ["serde"] }
+bitflags = { version = "2", features = ["serde"] }
+thiserror = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Deterministic RNG
+rand = "0.8"
+rand_chacha = { version = "0.3", features = ["serde1"] }
+
+# Async runtime, HTTP/WebSocket server & testing
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.8", features = ["ws"] }
+futures-util = "0.3"
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.6", features = ["cors", "trace", "fs"] }
+http-body-util = "0.1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+
+# Scripting & card migration
+rhai = { version = "1", features = ["sync", "serde"] }
+walkdir = "2"
+regex = "1"
+rayon = "1"
+clap = { version = "4", features = ["derive"] }
+
+# Logging & diagnostics
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

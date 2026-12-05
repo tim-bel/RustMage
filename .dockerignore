@@ -1,0 +1,51 @@
+# Version control & CI
+.git
+.github
+.devcontainer
+.travis
+.travis.yml
+
+# Rust build artifacts
+target/
+**/target/
+
+# Frontend dependencies & prebuilt output (rebuilt inside Docker stage 1)
+client/node_modules/
+client/dist/
+
+# Runtime Scryfall card image cache (mounted as a persistent volume)
+data/images/
+
+# Legacy Java XMage modules & optional bridge (not needed for the Rust server image)
+Mage/
+Mage.Client/
+Mage.Common/
+Mage.Plugins/
+Mage.Reports/
+Mage.Server/
+Mage.Server.Console/
+Mage.Server.Plugins/
+Mage.Sets/
+Mage.Tests/
+Mage.Verify/
+bridge/
+repository/
+Utils/
+pom.xml
+clean_dbs.sh
+Makefile
+
+# Docs, deploy configs, IDE, OS & local environment files
+deploy/
+docs/
+readme.md
+LICENSE.txt
+*.log
+*.log.*
+.env
+.env.*
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
